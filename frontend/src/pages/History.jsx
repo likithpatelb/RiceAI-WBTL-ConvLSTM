@@ -1,3 +1,4 @@
+import API_BASE_URL from '../api';
 import React, { useState, useEffect } from 'react';
 import { 
   Search, 
@@ -24,7 +25,7 @@ export default function History({ setActivePage, setLastPrediction }) {
   const fetchHistory = async () => {
     setLoading(true);
     try {
-      let url = '/api/history?limit=100';
+      let url = `${API_BASE_URL}/api/history?limit=100`;
       if (selectedDistrict !== 'all') url += `&district=${selectedDistrict}`;
       if (searchTerm) url += `&search=${searchTerm}`;
 
@@ -48,7 +49,7 @@ export default function History({ setActivePage, setLastPrediction }) {
     e.stopPropagation();
     if (!window.confirm('Delete this prediction record from history?')) return;
     try {
-      const res = await fetch(`/api/history/${id}`, { method: 'DELETE' });
+      const res = await fetch(`${API_BASE_URL}/api/history/${id}`, { method: 'DELETE' });
       if (res.ok) {
         setHistory(prev => prev.filter(item => item.id !== id));
         if (selectedRecord && selectedRecord.id === id) {

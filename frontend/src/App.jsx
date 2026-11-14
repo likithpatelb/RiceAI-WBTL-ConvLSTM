@@ -1,3 +1,4 @@
+import API_BASE_URL from './api';
 import React, { useState, useEffect, Component } from 'react';
 import Navbar from './components/Navbar';
 import Dashboard from './pages/Dashboard';
@@ -47,7 +48,7 @@ export default function App() {
   useEffect(() => {
     const checkHealth = async () => {
       try {
-        const res = await fetch('/api/health');
+        const res = await fetch(`${API_BASE_URL}/api/health`);
         if (res.ok) setServerStatus(true);
       } catch (err) {
         setServerStatus(false);
@@ -56,7 +57,7 @@ export default function App() {
 
     const loadBsoa = async () => {
       try {
-        const res = await fetch('/api/bsoa-selection');
+        const res = await fetch(`${API_BASE_URL}/api/bsoa-selection`);
         if (res.ok) {
           const data = await res.json();
           setBsoaData(data);
@@ -68,7 +69,7 @@ export default function App() {
 
     const loadModelInfo = async () => {
       try {
-        const res = await fetch('/api/model-info');
+        const res = await fetch(`${API_BASE_URL}/api/model-info`);
         if (res.ok) {
           const data = await res.json();
           setModelInfo(data);
@@ -80,7 +81,7 @@ export default function App() {
 
     const loadRecentHistory = async () => {
       try {
-        const res = await fetch('/api/history?limit=10');
+        const res = await fetch(`${API_BASE_URL}/api/history?limit=10`);
         if (res.ok) {
           const data = await res.json();
           setRecentPredictions(Array.isArray(data) ? data : []);
@@ -101,7 +102,7 @@ export default function App() {
 
   const handlePredictionSuccess = (predResult) => {
     setLastPrediction(predResult);
-    fetch('/api/history?limit=10')
+    fetch(`${API_BASE_URL}/api/history?limit=10`)
       .then(res => res.json())
       .then(data => setRecentPredictions(data))
       .catch(console.error);

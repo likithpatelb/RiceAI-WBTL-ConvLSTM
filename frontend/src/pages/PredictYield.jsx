@@ -1,3 +1,4 @@
+import API_BASE_URL from '../api';
 import React, { useState } from 'react';
 import { 
   Sparkles, 
@@ -132,7 +133,7 @@ export default function PredictYield({ setActivePage, setLastPrediction, bsoaDat
       await new Promise(r => setTimeout(r, 250));
       setGeeFetchStep(2);
 
-      const response = await fetch('/api/gee-fetch', {
+      const response = await fetch(`${API_BASE_URL}/api/gee-fetch`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -201,7 +202,7 @@ export default function PredictYield({ setActivePage, setLastPrediction, bsoaDat
       const bodyFormData = new FormData();
       fileList.forEach(f => bodyFormData.append('files', f));
 
-      const res = await fetch('/api/upload-geotiff-rasters', {
+      const res = await fetch(`${API_BASE_URL}/api/upload-geotiff-rasters`, {
         method: 'POST',
         body: bodyFormData
       });
@@ -284,7 +285,7 @@ export default function PredictYield({ setActivePage, setLastPrediction, bsoaDat
     };
 
     try {
-      const res = await fetch('/api/predict', {
+      const res = await fetch(`${API_BASE_URL}/api/predict`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
