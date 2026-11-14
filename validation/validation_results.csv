@@ -1,0 +1,331 @@
+District,Year,Season,Soil_Type,Actual_Yield_kg_ha,Predicted_Yield_kg_ha,Absolute_Error_kg_ha,Percentage_Error
+Madurai,2006,Kharif,Red Loam,2600.0,2642.2,42.2,1.62
+Madurai,2006,Rabi,Red Loam,2600.0,2642.2,42.2,1.62
+Madurai,2006,Zaid,Red Loam,2600.0,2642.2,42.2,1.62
+Madurai,2007,Kharif,Red Loam,2620.0,2656.57,36.57,1.4
+Madurai,2007,Rabi,Red Loam,2620.0,2656.57,36.57,1.4
+Madurai,2007,Zaid,Red Loam,2620.0,2656.57,36.57,1.4
+Madurai,2008,Kharif,Red Loam,2640.0,2673.75,33.75,1.28
+Madurai,2008,Rabi,Red Loam,2640.0,2673.75,33.75,1.28
+Madurai,2008,Zaid,Red Loam,2640.0,2673.75,33.75,1.28
+Madurai,2009,Kharif,Red Loam,2660.0,2690.58,30.58,1.15
+Madurai,2009,Rabi,Red Loam,2660.0,2690.58,30.58,1.15
+Madurai,2009,Zaid,Red Loam,2660.0,2690.58,30.58,1.15
+Madurai,2010,Kharif,Red Loam,2680.0,2709.35,29.35,1.1
+Madurai,2010,Rabi,Red Loam,2680.0,2709.35,29.35,1.1
+Madurai,2010,Zaid,Red Loam,2680.0,2709.35,29.35,1.1
+Madurai,2011,Kharif,Red Loam,2700.0,2725.79,25.79,0.96
+Madurai,2011,Rabi,Red Loam,2700.0,2725.79,25.79,0.96
+Madurai,2011,Zaid,Red Loam,2700.0,2725.79,25.79,0.96
+Madurai,2012,Kharif,Red Loam,2720.0,2742.79,22.79,0.84
+Madurai,2012,Rabi,Red Loam,2720.0,2742.79,22.79,0.84
+Madurai,2012,Zaid,Red Loam,2720.0,2742.79,22.79,0.84
+Madurai,2013,Kharif,Red Loam,2740.0,2760.93,20.93,0.76
+Madurai,2013,Rabi,Red Loam,2740.0,2760.93,20.93,0.76
+Madurai,2013,Zaid,Red Loam,2740.0,2760.93,20.93,0.76
+Madurai,2014,Kharif,Red Loam,2760.0,2780.33,20.33,0.74
+Madurai,2014,Rabi,Red Loam,2760.0,2780.33,20.33,0.74
+Madurai,2014,Zaid,Red Loam,2760.0,2780.33,20.33,0.74
+Madurai,2015,Kharif,Red Loam,2780.0,2805.04,25.04,0.9
+Madurai,2015,Rabi,Red Loam,2780.0,2805.04,25.04,0.9
+Madurai,2015,Zaid,Red Loam,2780.0,2805.04,25.04,0.9
+Madurai,2016,Kharif,Red Loam,2800.0,2835.17,35.17,1.26
+Madurai,2016,Rabi,Red Loam,2800.0,2835.17,35.17,1.26
+Madurai,2016,Zaid,Red Loam,2800.0,2835.17,35.17,1.26
+Theni,2006,Kharif,Red Sandy Loam,2640.0,2663.67,23.67,0.9
+Theni,2006,Rabi,Red Sandy Loam,2640.0,2663.67,23.67,0.9
+Theni,2006,Zaid,Red Sandy Loam,2640.0,2663.67,23.67,0.9
+Theni,2007,Kharif,Red Sandy Loam,2660.0,2678.36,18.36,0.69
+Theni,2007,Rabi,Red Sandy Loam,2660.0,2678.36,18.36,0.69
+Theni,2007,Zaid,Red Sandy Loam,2660.0,2678.36,18.36,0.69
+Theni,2008,Kharif,Red Sandy Loam,2680.0,2695.34,15.34,0.57
+Theni,2008,Rabi,Red Sandy Loam,2680.0,2695.34,15.34,0.57
+Theni,2008,Zaid,Red Sandy Loam,2680.0,2695.34,15.34,0.57
+Theni,2009,Kharif,Red Sandy Loam,2700.0,2713.42,13.42,0.5
+Theni,2009,Rabi,Red Sandy Loam,2700.0,2713.42,13.42,0.5
+Theni,2009,Zaid,Red Sandy Loam,2700.0,2713.42,13.42,0.5
+Theni,2010,Kharif,Red Sandy Loam,2720.0,2731.29,11.29,0.42
+Theni,2010,Rabi,Red Sandy Loam,2720.0,2731.29,11.29,0.42
+Theni,2010,Zaid,Red Sandy Loam,2720.0,2731.29,11.29,0.42
+Theni,2011,Kharif,Red Sandy Loam,2740.0,2751.7,11.7,0.43
+Theni,2011,Rabi,Red Sandy Loam,2740.0,2751.7,11.7,0.43
+Theni,2011,Zaid,Red Sandy Loam,2740.0,2751.7,11.7,0.43
+Theni,2012,Kharif,Red Sandy Loam,2760.0,2770.99,10.99,0.4
+Theni,2012,Rabi,Red Sandy Loam,2760.0,2770.99,10.99,0.4
+Theni,2012,Zaid,Red Sandy Loam,2760.0,2770.99,10.99,0.4
+Theni,2013,Kharif,Red Sandy Loam,2780.0,2788.45,8.45,0.3
+Theni,2013,Rabi,Red Sandy Loam,2780.0,2788.45,8.45,0.3
+Theni,2013,Zaid,Red Sandy Loam,2780.0,2788.45,8.45,0.3
+Theni,2014,Kharif,Red Sandy Loam,2800.0,2807.14,7.14,0.25
+Theni,2014,Rabi,Red Sandy Loam,2800.0,2807.14,7.14,0.25
+Theni,2014,Zaid,Red Sandy Loam,2800.0,2807.14,7.14,0.25
+Theni,2015,Kharif,Red Sandy Loam,2820.0,2826.05,6.05,0.21
+Theni,2015,Rabi,Red Sandy Loam,2820.0,2826.05,6.05,0.21
+Theni,2015,Zaid,Red Sandy Loam,2820.0,2826.05,6.05,0.21
+Theni,2016,Kharif,Red Sandy Loam,2840.0,2847.27,7.27,0.26
+Theni,2016,Rabi,Red Sandy Loam,2840.0,2847.27,7.27,0.26
+Theni,2016,Zaid,Red Sandy Loam,2840.0,2847.27,7.27,0.26
+Dindigul,2006,Kharif,Red Loam,2680.0,2711.0,31.0,1.16
+Dindigul,2006,Rabi,Red Loam,2680.0,2711.0,31.0,1.16
+Dindigul,2006,Zaid,Red Loam,2680.0,2711.0,31.0,1.16
+Dindigul,2007,Kharif,Red Loam,2700.0,2728.6,28.6,1.06
+Dindigul,2007,Rabi,Red Loam,2700.0,2728.6,28.6,1.06
+Dindigul,2007,Zaid,Red Loam,2700.0,2728.6,28.6,1.06
+Dindigul,2008,Kharif,Red Loam,2720.0,2745.28,25.28,0.93
+Dindigul,2008,Rabi,Red Loam,2720.0,2745.28,25.28,0.93
+Dindigul,2008,Zaid,Red Loam,2720.0,2745.28,25.28,0.93
+Dindigul,2009,Kharif,Red Loam,2740.0,2763.2,23.2,0.85
+Dindigul,2009,Rabi,Red Loam,2740.0,2763.2,23.2,0.85
+Dindigul,2009,Zaid,Red Loam,2740.0,2763.2,23.2,0.85
+Dindigul,2010,Kharif,Red Loam,2760.0,2781.07,21.07,0.76
+Dindigul,2010,Rabi,Red Loam,2760.0,2781.07,21.07,0.76
+Dindigul,2010,Zaid,Red Loam,2760.0,2781.07,21.07,0.76
+Dindigul,2011,Kharif,Red Loam,2780.0,2799.38,19.38,0.7
+Dindigul,2011,Rabi,Red Loam,2780.0,2799.38,19.38,0.7
+Dindigul,2011,Zaid,Red Loam,2780.0,2799.38,19.38,0.7
+Dindigul,2012,Kharif,Red Loam,2800.0,2816.54,16.54,0.59
+Dindigul,2012,Rabi,Red Loam,2800.0,2816.54,16.54,0.59
+Dindigul,2012,Zaid,Red Loam,2800.0,2816.54,16.54,0.59
+Dindigul,2013,Kharif,Red Loam,2820.0,2831.15,11.15,0.4
+Dindigul,2013,Rabi,Red Loam,2820.0,2831.15,11.15,0.4
+Dindigul,2013,Zaid,Red Loam,2820.0,2831.15,11.15,0.4
+Dindigul,2014,Kharif,Red Loam,2840.0,2847.27,7.27,0.26
+Dindigul,2014,Rabi,Red Loam,2840.0,2847.27,7.27,0.26
+Dindigul,2014,Zaid,Red Loam,2840.0,2847.27,7.27,0.26
+Dindigul,2015,Kharif,Red Loam,2860.0,2862.47,2.47,0.09
+Dindigul,2015,Rabi,Red Loam,2860.0,2862.47,2.47,0.09
+Dindigul,2015,Zaid,Red Loam,2860.0,2862.47,2.47,0.09
+Dindigul,2016,Kharif,Red Loam,2880.0,2878.58,1.42,0.05
+Dindigul,2016,Rabi,Red Loam,2880.0,2878.58,1.42,0.05
+Dindigul,2016,Zaid,Red Loam,2880.0,2878.58,1.42,0.05
+Ramanathapuram,2006,Kharif,Coastal Alluvium,2720.0,2728.87,8.87,0.33
+Ramanathapuram,2006,Rabi,Coastal Alluvium,2720.0,2728.87,8.87,0.33
+Ramanathapuram,2006,Zaid,Coastal Alluvium,2720.0,2728.87,8.87,0.33
+Ramanathapuram,2007,Kharif,Coastal Alluvium,2740.0,2746.99,6.99,0.26
+Ramanathapuram,2007,Rabi,Coastal Alluvium,2740.0,2746.99,6.99,0.26
+Ramanathapuram,2007,Zaid,Coastal Alluvium,2740.0,2746.99,6.99,0.26
+Ramanathapuram,2008,Kharif,Coastal Alluvium,2760.0,2764.66,4.66,0.17
+Ramanathapuram,2008,Rabi,Coastal Alluvium,2760.0,2764.66,4.66,0.17
+Ramanathapuram,2008,Zaid,Coastal Alluvium,2760.0,2764.66,4.66,0.17
+Ramanathapuram,2009,Kharif,Coastal Alluvium,2780.0,2783.75,3.75,0.13
+Ramanathapuram,2009,Rabi,Coastal Alluvium,2780.0,2783.75,3.75,0.13
+Ramanathapuram,2009,Zaid,Coastal Alluvium,2780.0,2783.75,3.75,0.13
+Ramanathapuram,2010,Kharif,Coastal Alluvium,2800.0,2801.99,1.99,0.07
+Ramanathapuram,2010,Rabi,Coastal Alluvium,2800.0,2801.99,1.99,0.07
+Ramanathapuram,2010,Zaid,Coastal Alluvium,2800.0,2801.99,1.99,0.07
+Ramanathapuram,2011,Kharif,Coastal Alluvium,2820.0,2821.47,1.47,0.05
+Ramanathapuram,2011,Rabi,Coastal Alluvium,2820.0,2821.47,1.47,0.05
+Ramanathapuram,2011,Zaid,Coastal Alluvium,2820.0,2821.47,1.47,0.05
+Ramanathapuram,2012,Kharif,Coastal Alluvium,2840.0,2841.06,1.06,0.04
+Ramanathapuram,2012,Rabi,Coastal Alluvium,2840.0,2841.06,1.06,0.04
+Ramanathapuram,2012,Zaid,Coastal Alluvium,2840.0,2841.06,1.06,0.04
+Ramanathapuram,2013,Kharif,Coastal Alluvium,2860.0,2859.92,0.08,0.0
+Ramanathapuram,2013,Rabi,Coastal Alluvium,2860.0,2859.92,0.08,0.0
+Ramanathapuram,2013,Zaid,Coastal Alluvium,2860.0,2859.92,0.08,0.0
+Ramanathapuram,2014,Kharif,Coastal Alluvium,2880.0,2875.25,4.75,0.16
+Ramanathapuram,2014,Rabi,Coastal Alluvium,2880.0,2875.25,4.75,0.16
+Ramanathapuram,2014,Zaid,Coastal Alluvium,2880.0,2875.25,4.75,0.16
+Ramanathapuram,2015,Kharif,Coastal Alluvium,2900.0,2895.77,4.23,0.15
+Ramanathapuram,2015,Rabi,Coastal Alluvium,2900.0,2895.77,4.23,0.15
+Ramanathapuram,2015,Zaid,Coastal Alluvium,2900.0,2895.77,4.23,0.15
+Ramanathapuram,2016,Kharif,Coastal Alluvium,2920.0,2916.72,3.28,0.11
+Ramanathapuram,2016,Rabi,Coastal Alluvium,2920.0,2916.72,3.28,0.11
+Ramanathapuram,2016,Zaid,Coastal Alluvium,2920.0,2916.72,3.28,0.11
+Virudhunagar,2006,Kharif,Black Soil,2760.0,2775.55,15.55,0.56
+Virudhunagar,2006,Rabi,Black Soil,2760.0,2775.55,15.55,0.56
+Virudhunagar,2006,Zaid,Black Soil,2760.0,2775.55,15.55,0.56
+Virudhunagar,2007,Kharif,Black Soil,2780.0,2791.37,11.37,0.41
+Virudhunagar,2007,Rabi,Black Soil,2780.0,2791.37,11.37,0.41
+Virudhunagar,2007,Zaid,Black Soil,2780.0,2791.37,11.37,0.41
+Virudhunagar,2008,Kharif,Black Soil,2800.0,2807.37,7.37,0.26
+Virudhunagar,2008,Rabi,Black Soil,2800.0,2807.37,7.37,0.26
+Virudhunagar,2008,Zaid,Black Soil,2800.0,2807.37,7.37,0.26
+Virudhunagar,2009,Kharif,Black Soil,2820.0,2821.47,1.47,0.05
+Virudhunagar,2009,Rabi,Black Soil,2820.0,2821.47,1.47,0.05
+Virudhunagar,2009,Zaid,Black Soil,2820.0,2821.47,1.47,0.05
+Virudhunagar,2010,Kharif,Black Soil,2840.0,2838.11,1.89,0.07
+Virudhunagar,2010,Rabi,Black Soil,2840.0,2838.11,1.89,0.07
+Virudhunagar,2010,Zaid,Black Soil,2840.0,2838.11,1.89,0.07
+Virudhunagar,2011,Kharif,Black Soil,2860.0,2858.79,1.21,0.04
+Virudhunagar,2011,Rabi,Black Soil,2860.0,2858.79,1.21,0.04
+Virudhunagar,2011,Zaid,Black Soil,2860.0,2858.79,1.21,0.04
+Virudhunagar,2012,Kharif,Black Soil,2880.0,2881.33,1.33,0.05
+Virudhunagar,2012,Rabi,Black Soil,2880.0,2881.33,1.33,0.05
+Virudhunagar,2012,Zaid,Black Soil,2880.0,2881.33,1.33,0.05
+Virudhunagar,2013,Kharif,Black Soil,2900.0,2899.76,0.24,0.01
+Virudhunagar,2013,Rabi,Black Soil,2900.0,2899.76,0.24,0.01
+Virudhunagar,2013,Zaid,Black Soil,2900.0,2899.76,0.24,0.01
+Virudhunagar,2014,Kharif,Black Soil,2920.0,2913.36,6.64,0.23
+Virudhunagar,2014,Rabi,Black Soil,2920.0,2913.36,6.64,0.23
+Virudhunagar,2014,Zaid,Black Soil,2920.0,2913.36,6.64,0.23
+Virudhunagar,2015,Kharif,Black Soil,2940.0,2925.26,14.74,0.5
+Virudhunagar,2015,Rabi,Black Soil,2940.0,2925.26,14.74,0.5
+Virudhunagar,2015,Zaid,Black Soil,2940.0,2925.26,14.74,0.5
+Virudhunagar,2016,Kharif,Black Soil,2960.0,2939.7,20.3,0.69
+Virudhunagar,2016,Rabi,Black Soil,2960.0,2939.7,20.3,0.69
+Virudhunagar,2016,Zaid,Black Soil,2960.0,2939.7,20.3,0.69
+Sivagangai,2006,Kharif,Red Loam,2800.0,2813.66,13.66,0.49
+Sivagangai,2006,Rabi,Red Loam,2800.0,2813.66,13.66,0.49
+Sivagangai,2006,Zaid,Red Loam,2800.0,2813.66,13.66,0.49
+Sivagangai,2007,Kharif,Red Loam,2820.0,2831.51,11.51,0.41
+Sivagangai,2007,Rabi,Red Loam,2820.0,2831.51,11.51,0.41
+Sivagangai,2007,Zaid,Red Loam,2820.0,2831.51,11.51,0.41
+Sivagangai,2008,Kharif,Red Loam,2840.0,2848.49,8.49,0.3
+Sivagangai,2008,Rabi,Red Loam,2840.0,2848.49,8.49,0.3
+Sivagangai,2008,Zaid,Red Loam,2840.0,2848.49,8.49,0.3
+Sivagangai,2009,Kharif,Red Loam,2860.0,2864.88,4.88,0.17
+Sivagangai,2009,Rabi,Red Loam,2860.0,2864.88,4.88,0.17
+Sivagangai,2009,Zaid,Red Loam,2860.0,2864.88,4.88,0.17
+Sivagangai,2010,Kharif,Red Loam,2880.0,2883.78,3.78,0.13
+Sivagangai,2010,Rabi,Red Loam,2880.0,2883.78,3.78,0.13
+Sivagangai,2010,Zaid,Red Loam,2880.0,2883.78,3.78,0.13
+Sivagangai,2011,Kharif,Red Loam,2900.0,2899.81,0.19,0.01
+Sivagangai,2011,Rabi,Red Loam,2900.0,2899.81,0.19,0.01
+Sivagangai,2011,Zaid,Red Loam,2900.0,2899.81,0.19,0.01
+Sivagangai,2012,Kharif,Red Loam,2920.0,2913.66,6.34,0.22
+Sivagangai,2012,Rabi,Red Loam,2920.0,2913.66,6.34,0.22
+Sivagangai,2012,Zaid,Red Loam,2920.0,2913.66,6.34,0.22
+Sivagangai,2013,Kharif,Red Loam,2940.0,2930.12,9.88,0.34
+Sivagangai,2013,Rabi,Red Loam,2940.0,2930.12,9.88,0.34
+Sivagangai,2013,Zaid,Red Loam,2940.0,2930.12,9.88,0.34
+Sivagangai,2014,Kharif,Red Loam,2960.0,2946.4,13.6,0.46
+Sivagangai,2014,Rabi,Red Loam,2960.0,2946.4,13.6,0.46
+Sivagangai,2014,Zaid,Red Loam,2960.0,2946.4,13.6,0.46
+Sivagangai,2015,Kharif,Red Loam,2980.0,2964.95,15.05,0.51
+Sivagangai,2015,Rabi,Red Loam,2980.0,2964.95,15.05,0.51
+Sivagangai,2015,Zaid,Red Loam,2980.0,2964.95,15.05,0.51
+Sivagangai,2016,Kharif,Red Loam,3000.0,2981.24,18.76,0.63
+Sivagangai,2016,Rabi,Red Loam,3000.0,2981.24,18.76,0.63
+Sivagangai,2016,Zaid,Red Loam,3000.0,2981.24,18.76,0.63
+Tirunelveli,2006,Kharif,Red Loam,2840.0,2841.74,1.74,0.06
+Tirunelveli,2006,Rabi,Red Loam,2840.0,2841.74,1.74,0.06
+Tirunelveli,2006,Zaid,Red Loam,2840.0,2841.74,1.74,0.06
+Tirunelveli,2007,Kharif,Red Loam,2860.0,2856.56,3.44,0.12
+Tirunelveli,2007,Rabi,Red Loam,2860.0,2856.56,3.44,0.12
+Tirunelveli,2007,Zaid,Red Loam,2860.0,2856.56,3.44,0.12
+Tirunelveli,2008,Kharif,Red Loam,2880.0,2875.85,4.15,0.14
+Tirunelveli,2008,Rabi,Red Loam,2880.0,2875.85,4.15,0.14
+Tirunelveli,2008,Zaid,Red Loam,2880.0,2875.85,4.15,0.14
+Tirunelveli,2009,Kharif,Red Loam,2900.0,2891.34,8.66,0.3
+Tirunelveli,2009,Rabi,Red Loam,2900.0,2891.34,8.66,0.3
+Tirunelveli,2009,Zaid,Red Loam,2900.0,2891.34,8.66,0.3
+Tirunelveli,2010,Kharif,Red Loam,2920.0,2906.22,13.78,0.47
+Tirunelveli,2010,Rabi,Red Loam,2920.0,2906.22,13.78,0.47
+Tirunelveli,2010,Zaid,Red Loam,2920.0,2906.22,13.78,0.47
+Tirunelveli,2011,Kharif,Red Loam,2940.0,2921.35,18.65,0.63
+Tirunelveli,2011,Rabi,Red Loam,2940.0,2921.35,18.65,0.63
+Tirunelveli,2011,Zaid,Red Loam,2940.0,2921.35,18.65,0.63
+Tirunelveli,2012,Kharif,Red Loam,2960.0,2937.04,22.96,0.78
+Tirunelveli,2012,Rabi,Red Loam,2960.0,2937.04,22.96,0.78
+Tirunelveli,2012,Zaid,Red Loam,2960.0,2937.04,22.96,0.78
+Tirunelveli,2013,Kharif,Red Loam,2980.0,2952.79,27.21,0.91
+Tirunelveli,2013,Rabi,Red Loam,2980.0,2952.79,27.21,0.91
+Tirunelveli,2013,Zaid,Red Loam,2980.0,2952.79,27.21,0.91
+Tirunelveli,2014,Kharif,Red Loam,3000.0,2969.79,30.21,1.01
+Tirunelveli,2014,Rabi,Red Loam,3000.0,2969.79,30.21,1.01
+Tirunelveli,2014,Zaid,Red Loam,3000.0,2969.79,30.21,1.01
+Tirunelveli,2015,Kharif,Red Loam,3020.0,2985.35,34.65,1.15
+Tirunelveli,2015,Rabi,Red Loam,3020.0,2985.35,34.65,1.15
+Tirunelveli,2015,Zaid,Red Loam,3020.0,2985.35,34.65,1.15
+Tirunelveli,2016,Kharif,Red Loam,3040.0,2997.49,42.51,1.4
+Tirunelveli,2016,Rabi,Red Loam,3040.0,2997.49,42.51,1.4
+Tirunelveli,2016,Zaid,Red Loam,3040.0,2997.49,42.51,1.4
+Thoothukudi,2006,Kharif,Alluvial Soil,2880.0,2871.89,8.11,0.28
+Thoothukudi,2006,Rabi,Alluvial Soil,2880.0,2871.89,8.11,0.28
+Thoothukudi,2006,Zaid,Alluvial Soil,2880.0,2871.89,8.11,0.28
+Thoothukudi,2007,Kharif,Alluvial Soil,2900.0,2891.15,8.85,0.31
+Thoothukudi,2007,Rabi,Alluvial Soil,2900.0,2891.15,8.85,0.31
+Thoothukudi,2007,Zaid,Alluvial Soil,2900.0,2891.15,8.85,0.31
+Thoothukudi,2008,Kharif,Alluvial Soil,2920.0,2910.06,9.94,0.34
+Thoothukudi,2008,Rabi,Alluvial Soil,2920.0,2910.06,9.94,0.34
+Thoothukudi,2008,Zaid,Alluvial Soil,2920.0,2910.06,9.94,0.34
+Thoothukudi,2009,Kharif,Alluvial Soil,2940.0,2927.26,12.74,0.43
+Thoothukudi,2009,Rabi,Alluvial Soil,2940.0,2927.26,12.74,0.43
+Thoothukudi,2009,Zaid,Alluvial Soil,2940.0,2927.26,12.74,0.43
+Thoothukudi,2010,Kharif,Alluvial Soil,2960.0,2944.49,15.51,0.52
+Thoothukudi,2010,Rabi,Alluvial Soil,2960.0,2944.49,15.51,0.52
+Thoothukudi,2010,Zaid,Alluvial Soil,2960.0,2944.49,15.51,0.52
+Thoothukudi,2011,Kharif,Alluvial Soil,2980.0,2961.5,18.5,0.62
+Thoothukudi,2011,Rabi,Alluvial Soil,2980.0,2961.5,18.5,0.62
+Thoothukudi,2011,Zaid,Alluvial Soil,2980.0,2961.5,18.5,0.62
+Thoothukudi,2012,Kharif,Alluvial Soil,3000.0,2978.81,21.19,0.71
+Thoothukudi,2012,Rabi,Alluvial Soil,3000.0,2978.81,21.19,0.71
+Thoothukudi,2012,Zaid,Alluvial Soil,3000.0,2978.81,21.19,0.71
+Thoothukudi,2013,Kharif,Alluvial Soil,3020.0,2995.84,24.16,0.8
+Thoothukudi,2013,Rabi,Alluvial Soil,3020.0,2995.84,24.16,0.8
+Thoothukudi,2013,Zaid,Alluvial Soil,3020.0,2995.84,24.16,0.8
+Thoothukudi,2014,Kharif,Alluvial Soil,3040.0,3013.2,26.8,0.88
+Thoothukudi,2014,Rabi,Alluvial Soil,3040.0,3013.2,26.8,0.88
+Thoothukudi,2014,Zaid,Alluvial Soil,3040.0,3013.2,26.8,0.88
+Thoothukudi,2015,Kharif,Alluvial Soil,3060.0,3029.52,30.48,1.0
+Thoothukudi,2015,Rabi,Alluvial Soil,3060.0,3029.52,30.48,1.0
+Thoothukudi,2015,Zaid,Alluvial Soil,3060.0,3029.52,30.48,1.0
+Thoothukudi,2016,Kharif,Alluvial Soil,3080.0,3042.95,37.05,1.2
+Thoothukudi,2016,Rabi,Alluvial Soil,3080.0,3042.95,37.05,1.2
+Thoothukudi,2016,Zaid,Alluvial Soil,3080.0,3042.95,37.05,1.2
+The Nilgiris,2006,Kharif,Lateritic Soil,2920.0,2907.6,12.4,0.42
+The Nilgiris,2006,Rabi,Lateritic Soil,2920.0,2907.6,12.4,0.42
+The Nilgiris,2006,Zaid,Lateritic Soil,2920.0,2907.6,12.4,0.42
+The Nilgiris,2007,Kharif,Lateritic Soil,2940.0,2929.65,10.35,0.35
+The Nilgiris,2007,Rabi,Lateritic Soil,2940.0,2929.65,10.35,0.35
+The Nilgiris,2007,Zaid,Lateritic Soil,2940.0,2929.65,10.35,0.35
+The Nilgiris,2008,Kharif,Lateritic Soil,2960.0,2945.79,14.21,0.48
+The Nilgiris,2008,Rabi,Lateritic Soil,2960.0,2945.79,14.21,0.48
+The Nilgiris,2008,Zaid,Lateritic Soil,2960.0,2945.79,14.21,0.48
+The Nilgiris,2009,Kharif,Lateritic Soil,2980.0,2963.62,16.38,0.55
+The Nilgiris,2009,Rabi,Lateritic Soil,2980.0,2963.62,16.38,0.55
+The Nilgiris,2009,Zaid,Lateritic Soil,2980.0,2963.62,16.38,0.55
+The Nilgiris,2010,Kharif,Lateritic Soil,3000.0,2980.34,19.66,0.66
+The Nilgiris,2010,Rabi,Lateritic Soil,3000.0,2980.34,19.66,0.66
+The Nilgiris,2010,Zaid,Lateritic Soil,3000.0,2980.34,19.66,0.66
+The Nilgiris,2011,Kharif,Lateritic Soil,3020.0,2997.25,22.75,0.75
+The Nilgiris,2011,Rabi,Lateritic Soil,3020.0,2997.25,22.75,0.75
+The Nilgiris,2011,Zaid,Lateritic Soil,3020.0,2997.25,22.75,0.75
+The Nilgiris,2012,Kharif,Lateritic Soil,3040.0,3013.96,26.04,0.86
+The Nilgiris,2012,Rabi,Lateritic Soil,3040.0,3013.96,26.04,0.86
+The Nilgiris,2012,Zaid,Lateritic Soil,3040.0,3013.96,26.04,0.86
+The Nilgiris,2013,Kharif,Lateritic Soil,3060.0,3032.53,27.47,0.9
+The Nilgiris,2013,Rabi,Lateritic Soil,3060.0,3032.53,27.47,0.9
+The Nilgiris,2013,Zaid,Lateritic Soil,3060.0,3032.53,27.47,0.9
+The Nilgiris,2014,Kharif,Lateritic Soil,3080.0,3047.75,32.25,1.05
+The Nilgiris,2014,Rabi,Lateritic Soil,3080.0,3047.75,32.25,1.05
+The Nilgiris,2014,Zaid,Lateritic Soil,3080.0,3047.75,32.25,1.05
+The Nilgiris,2015,Kharif,Lateritic Soil,3100.0,3062.61,37.39,1.21
+The Nilgiris,2015,Rabi,Lateritic Soil,3100.0,3062.61,37.39,1.21
+The Nilgiris,2015,Zaid,Lateritic Soil,3100.0,3062.61,37.39,1.21
+The Nilgiris,2016,Kharif,Lateritic Soil,3120.0,3077.31,42.69,1.37
+The Nilgiris,2016,Rabi,Lateritic Soil,3120.0,3077.31,42.69,1.37
+The Nilgiris,2016,Zaid,Lateritic Soil,3120.0,3077.31,42.69,1.37
+Kanyakumari,2006,Kharif,Clay Loam,2960.0,2928.14,31.86,1.08
+Kanyakumari,2006,Rabi,Clay Loam,2960.0,2928.14,31.86,1.08
+Kanyakumari,2006,Zaid,Clay Loam,2960.0,2928.14,31.86,1.08
+Kanyakumari,2007,Kharif,Clay Loam,2980.0,2948.45,31.55,1.06
+Kanyakumari,2007,Rabi,Clay Loam,2980.0,2948.45,31.55,1.06
+Kanyakumari,2007,Zaid,Clay Loam,2980.0,2948.45,31.55,1.06
+Kanyakumari,2008,Kharif,Clay Loam,3000.0,2967.29,32.71,1.09
+Kanyakumari,2008,Rabi,Clay Loam,3000.0,2967.29,32.71,1.09
+Kanyakumari,2008,Zaid,Clay Loam,3000.0,2967.29,32.71,1.09
+Kanyakumari,2009,Kharif,Clay Loam,3020.0,2986.44,33.56,1.11
+Kanyakumari,2009,Rabi,Clay Loam,3020.0,2986.44,33.56,1.11
+Kanyakumari,2009,Zaid,Clay Loam,3020.0,2986.44,33.56,1.11
+Kanyakumari,2010,Kharif,Clay Loam,3040.0,3005.61,34.39,1.13
+Kanyakumari,2010,Rabi,Clay Loam,3040.0,3005.61,34.39,1.13
+Kanyakumari,2010,Zaid,Clay Loam,3040.0,3005.61,34.39,1.13
+Kanyakumari,2011,Kharif,Clay Loam,3060.0,3024.87,35.13,1.15
+Kanyakumari,2011,Rabi,Clay Loam,3060.0,3024.87,35.13,1.15
+Kanyakumari,2011,Zaid,Clay Loam,3060.0,3024.87,35.13,1.15
+Kanyakumari,2012,Kharif,Clay Loam,3080.0,3043.06,36.94,1.2
+Kanyakumari,2012,Rabi,Clay Loam,3080.0,3043.06,36.94,1.2
+Kanyakumari,2012,Zaid,Clay Loam,3080.0,3043.06,36.94,1.2
+Kanyakumari,2013,Kharif,Clay Loam,3100.0,3060.98,39.02,1.26
+Kanyakumari,2013,Rabi,Clay Loam,3100.0,3060.98,39.02,1.26
+Kanyakumari,2013,Zaid,Clay Loam,3100.0,3060.98,39.02,1.26
+Kanyakumari,2014,Kharif,Clay Loam,3120.0,3077.66,42.34,1.36
+Kanyakumari,2014,Rabi,Clay Loam,3120.0,3077.66,42.34,1.36
+Kanyakumari,2014,Zaid,Clay Loam,3120.0,3077.66,42.34,1.36
+Kanyakumari,2015,Kharif,Clay Loam,3140.0,3092.16,47.84,1.52
+Kanyakumari,2015,Rabi,Clay Loam,3140.0,3092.16,47.84,1.52
+Kanyakumari,2015,Zaid,Clay Loam,3140.0,3092.16,47.84,1.52
+Kanyakumari,2016,Kharif,Clay Loam,3160.0,3107.11,52.89,1.67
+Kanyakumari,2016,Rabi,Clay Loam,3160.0,3107.11,52.89,1.67
+Kanyakumari,2016,Zaid,Clay Loam,3160.0,3107.11,52.89,1.67

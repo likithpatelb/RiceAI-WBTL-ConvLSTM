@@ -1,0 +1,57 @@
+[
+  {
+    "feature": "Fertilizer",
+    "importance": 82.1,
+    "mean_abs_shap_kg_ha": 93.38
+  },
+  {
+    "feature": "Soil Type_Clay Loam",
+    "importance": 2.7,
+    "mean_abs_shap_kg_ha": 3.12
+  },
+  {
+    "feature": "District_Madurai",
+    "importance": 2.6,
+    "mean_abs_shap_kg_ha": 2.96
+  },
+  {
+    "feature": "Soil Type_Coastal Alluvium",
+    "importance": 2.3,
+    "mean_abs_shap_kg_ha": 2.62
+  },
+  {
+    "feature": "EVI_max",
+    "importance": 1.9,
+    "mean_abs_shap_kg_ha": 2.12
+  },
+  {
+    "feature": "District_Dindigul",
+    "importance": 1.8,
+    "mean_abs_shap_kg_ha": 2.04
+  },
+  {
+    "feature": "Soil Type_Red Sandy Loam",
+    "importance": 1.6,
+    "mean_abs_shap_kg_ha": 1.88
+  },
+  {
+    "feature": "District_The Nilgiris",
+    "importance": 1.6,
+    "mean_abs_shap_kg_ha": 1.78
+  },
+  {
+    "feature": "Soil Type_Alluvial Soil",
+    "importance": 1.3,
+    "mean_abs_shap_kg_ha": 1.46
+  },
+  {
+    "feature": "Soil Type_Black Soil",
+    "importance": 1.1,
+    "mean_abs_shap_kg_ha": 1.26
+  },
+  {
+    "feature": "District_Tirunelveli",
+    "importance": 1.0,
+    "mean_abs_shap_kg_ha": 1.11
+  }
+]

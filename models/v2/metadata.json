@@ -1,0 +1,71 @@
+{
+  "version": "v2",
+  "label": "Extended agricultural model (V2)",
+  "description": "SA-BSOA-selected agricultural and satellite features.",
+  "seasons": [
+    "Kharif",
+    "Rabi",
+    "Zaid"
+  ],
+  "satellite_bands": [
+    "NDVI",
+    "EVI",
+    "LST_Day",
+    "Rainfall"
+  ],
+  "tabular_features": [
+    "Temperature",
+    "Rainfall",
+    "Fertilizer",
+    "District_Dindigul",
+    "District_Madurai",
+    "District_Ramanathapuram",
+    "District_Sivagangai",
+    "District_Theni",
+    "District_Tirunelveli",
+    "Season_Rabi",
+    "Soil Type_Alluvial Soil",
+    "Soil Type_Clay Loam"
+  ],
+  "input_fields": [
+    {
+      "key": "temperature",
+      "source_column": "Temperature",
+      "label": "Temperature",
+      "unit": "\u00b0C",
+      "minimum": -10,
+      "maximum": 65,
+      "default": 28
+    },
+    {
+      "key": "rainfall",
+      "source_column": "Rainfall",
+      "label": "Field rainfall",
+      "unit": "mm",
+      "minimum": 0,
+      "maximum": 5000,
+      "default": 650
+    },
+    {
+      "key": "fertilizer",
+      "source_column": "Fertilizer",
+      "label": "Fertilizer applied",
+      "unit": "kg/ha",
+      "minimum": 0,
+      "maximum": 1000,
+      "default": 95
+    }
+  ],
+  "required_location_fields": [
+    "district",
+    "soil_type"
+  ],
+  "manual_satellite_fields": [
+    "ndvi",
+    "evi",
+    "land_surface_temperature",
+    "satellite_rainfall"
+  ],
+  "training_rows": 90,
+  "holdout_rows": 20
+}

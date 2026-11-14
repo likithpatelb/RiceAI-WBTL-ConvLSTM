@@ -1,0 +1,27 @@
+Rice Yield Prediction Pipeline Validation Report
+==================================================
+1. Spatial Image Count: 1320 valid TIFF files
+2. Extra Files Ignored: 2
+3. Missing Expected Files Count: 0
+4. Image Tensor Shape: (330, 32, 32, 4)
+5. Tabular Tensor Shape: (110, 3, 11)
+6. Target Shape: (110,)
+7. Selected Feature Count: 11
+8. Selected Feature Names: ['Fertilizer', 'EVI_max', 'District_Dindigul', 'District_Madurai', 'District_The Nilgiris', 'District_Tirunelveli', 'Soil Type_Alluvial Soil', 'Soil Type_Black Soil', 'Soil Type_Clay Loam', 'Soil Type_Coastal Alluvium', 'Soil Type_Red Sandy Loam']
+9. Holdout Years: 2015, 2016
+10. Leakage Columns Removed: Yield, Area, Production
+11. First 10 Metadata Alignment Checks:
+District  Year Season  Metadata_Index_Used
+Dindigul  2006 Kharif                    0
+Dindigul  2006   Rabi                    1
+Dindigul  2006   Zaid                    2
+Dindigul  2007 Kharif                    3
+Dindigul  2007   Rabi                    4
+Dindigul  2007   Zaid                    5
+Dindigul  2008 Kharif                    6
+Dindigul  2008   Rabi                    7
+Dindigul  2008   Zaid                    8
+Dindigul  2009 Kharif                    9
+12. Train/Validation Sample Count (2006-2014): 90
+13. Holdout Sample Count (2015-2016): 20
+==================================================

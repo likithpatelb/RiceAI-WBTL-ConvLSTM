@@ -1,0 +1,18 @@
+{
+  "version": "v1",
+  "label": "Paper model (V1)",
+  "description": "Original IEEE-paper WBTL-ConvLSTM deployment model.",
+  "seasons": ["Kharif", "Rabi", "Zaid"],
+  "satellite_bands": ["NDVI", "EVI", "LST_Day", "Rainfall"],
+  "tabular_features": [
+    "Fertilizer", "EVI_max", "District_Dindigul", "District_Madurai",
+    "District_The Nilgiris", "District_Tirunelveli", "Soil Type_Alluvial Soil",
+    "Soil Type_Black Soil", "Soil Type_Clay Loam", "Soil Type_Coastal Alluvium",
+    "Soil Type_Red Sandy Loam"
+  ],
+  "input_fields": [
+    {"key": "fertilizer", "source_column": "Fertilizer", "label": "Fertilizer applied", "unit": "kg/ha", "minimum": 0, "maximum": 1000, "default": 95}
+  ],
+  "required_location_fields": ["district", "soil_type"],
+  "manual_satellite_fields": ["ndvi", "evi", "land_surface_temperature", "satellite_rainfall"]
+}

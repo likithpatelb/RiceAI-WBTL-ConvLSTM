@@ -1,0 +1,537 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+
+\usepackage{cite}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{url}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{placeins}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\textfloatsep}{6pt}
+\setlength{\floatsep}{6pt}
+\setlength{\intextsep}{6pt}
+\setlength{\abovedisplayskip}{4pt}
+\setlength{\belowdisplayskip}{4pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{3pt}
+
+\begin{document}
+
+\title{Optimized Spatio-Temporal Rice Yield Prediction Using Weighted Balanced Transfer Learning ConvLSTM}
+
+\author{
+\IEEEauthorblockN{
+Likith Patel B$^{1}$, Subhash S$^{2}$, Thanvitha$^{3}$, Trishan R$^{4}$, Sunitha K$^{5}$
+}
+\IEEEauthorblockA{
+Department of Information Science and Engineering\\
+\text{RNS Institute of Technology, Bengaluru, Karnataka, India}\\
+$^{1}$likithpatelb23is@rnsit.ac.in,
+$^{2}$subhashs23is@rnsit.ac.in,
+$^{3}$thanvitha23is@rnsit.ac.in,
+$^{4}$trishanr23is@rnsit.ac.in\\
+$^{5}$sunithakrisnamurthy@gmail.com
+}
+}
+
+\maketitle
+
+\begin{abstract}
+Accurate rice yield forecasting remains a key challenge in precision agriculture and food security due to highly complex environmental patterns and small target datasets. This paper presents a spatiotemporal transfer learning framework, WBTL-ConvLSTM, to predict regional crop yields. To overcome data scarcity, the model utilizes an unsupervised pretext transfer learning strategy: we pretrain the spatiotemporal ConvLSTM encoder to reconstruct geographical satellite image sequences before transferring and fine-tuning these weights on the target supervised yield prediction task. Furthermore, we capture seasonal crop-climate transitions by formatting observations into 3-step temporal sequences representing the main annual cropping seasons (Kharif, Rabi, and Zaid) over regional districts. This explicit temporal structure enables the ConvLSTM cells to exploit sequential climate and vegetation dynamics. We integrate the Self-Adaptive Binary Salamander Optimization Algorithm (SA-BSOA) for target feature selection, a spatial channel attention module (CBAM) to focus on key crop health zones, and a Multi-Head Self-Attention block over the temporal tabular features. Evaluated on a seasonal spatiotemporal dataset from Tamil Nadu (2006--2016) under a strict GroupKFold cross-validation protocol, our proposed model achieves superior generalization, obtaining an MAE of \textbf{6.9311} kg/ha, an RMSE of \textbf{9.2094} kg/ha, an $R^2$ of \textbf{0.9936}, a MAPE of \textbf{0.2296}\%, and an approximate prediction accuracy of \textbf{99.77}\%, outperforming modern deep learning baselines (LSTM, GRU, Transformer, and CNN).
+\end{abstract}
+
+\begin{IEEEkeywords}
+Rice yield prediction, ConvLSTM, Transfer Learning, Spatiotemporal Fusion, Multi-Head Attention, Binary Salamander Optimization.
+\end{IEEEkeywords}
+
+\section{Introduction}
+Accurate forecasting of rice yield is essential for supporting agricultural decision-making, enabling farmers and government agencies to optimize irrigation, plan fertilizer schedules, and manage food storage. Precision farming frameworks utilize remote sensing, regional weather records, and soil metrics to estimate crop yield gaps under climatic uncertainty \cite{mohamed2021smart, sah2024rice, de2024feasibility, sahoo2024advanced, sulistya2024prediction}. Similarly, combining Synthetic Aperture Radar (SAR) and optical remote sensing data highlights the importance of biophysical and satellite indicators for crop health monitoring.
+
+Recent developments in deep learning have led to the widespread adoption of spatiotemporal models like Convolutional LSTMs (ConvLSTM) to capture sequential and spatial relationships in climate and environmental prediction tasks \cite{shi2015convolutional, bassah2025forecasting}. Despite these advancements, current agricultural yield prediction frameworks suffer from three major research gaps:
+\begin{enumerate}
+\item \textbf{Underutilization of Spatial-Tabular Fusion}: Standard tabular architectures (like MLPs or simple 1D LSTMs) treat agricultural features as independent inputs, completely ignoring local spatial relationships (e.g., how crop health index maps correlate with soil characteristics).
+\item \textbf{Vulnerability to Small-Sample Overfitting}: Crop yield datasets are typically small and collected over limited timeframes. Training complex networks from scratch on such datasets often leads to severe overfitting and poor generalization to unseen years.
+\item \textbf{Lack of Temporal Sequence Modeling}: Existing spatiotemporal approaches often flatten seasonal transitions or model single time steps, which fails to capture intra-annual crop growth transitions.
+\end{enumerate}
+
+This work introduces the \textbf{WBTL-ConvLSTM} framework. Our key technical contributions include:
+\begin{itemize}
+\item \textbf{True Spatiotemporal Transfer Learning}: We implement an unsupervised pretext task (a Spatiotemporal Autoencoder) to reconstruct geographical satellite image sequences. By pretraining the ConvLSTM encoder on input reconstruction, the model learns general spatiotemporal environmental features before transferring and fine-tuning these weights on the target supervised yield prediction task.
+\item \textbf{Multi-Modal Branch Fusion}: We design a two-branch late fusion architecture. The spatial branch processes actual geographical 2D GEE spatial patches ($32 \times 32$ pixels representing real-world district crop coordinates), preserving physical spatial locality. The tabular branch processes selected soil, fertilizer, and district variables.
+\item \textbf{Explicit Temporal Sequence Modeling}: We structure the dataset into 3-step temporal sequences representing the main annual cropping seasons (Kharif, Rabi, and Zaid) over regional districts. This allows the ConvLSTM cells to capture seasonal transitions, solving the limitation of single-time-step models.
+\item \textbf{Advanced Attention Blocks}: We incorporate CBAM spatial attention to highlight critical agricultural regions and Multi-Head Self-Attention to capture temporal tabular patterns.
+\end{itemize}
+
+\section{Literature Review / Related Work}
+In recent years, researchers have extensively studied machine learning and deep learning methodologies for agricultural applications. General model explainability frameworks like SHAP \cite{lundberg2017unified} have been widely proposed in the literature to interpret black-box model predictions. Standard convolutional neural networks (CNNs) have also been explored to process spatial grids and extract features \cite{albawi2017understanding}. Additionally, multi-scale feature extractors and patch-based convolutional neural networks have been applied in manufacturing quality inspection tasks \cite{xing2026agentic}.
+
+Optimization metaheuristics are frequently utilized to resolve feature redundancy. Algorithms such as the Fire Salamander Optimization (FSO) \cite{zhang2025fire} and hybrid snake optimization models \cite{mai2024adaptive} have demonstrated strong search capabilities. In the domain of feature selection, hybrid wrapper-based selection approaches using interpretability tools have been developed to locate optimal feature sub-spaces \cite{santos2024shapley}. Spatial texture classification studies highlight the importance of multi-scale supervised entropy patterns for processing high-dimensional remote sensing rasters \cite{xu2025multi}. However, applying these models directly to small regional agricultural datasets often results in overfitting or poor generalization across unseen crop years, illustrating the necessity of transfer learning and robust spatiotemporal architectures.
+
+Recent studies have explored rice yield prediction, satellite-based crop monitoring, deep learning sequence models, feature optimization, and robust preprocessing. A concise review of ten relevant works is presented below.
+
+\begin{itemize}
+\item Mohamed et al. \cite{mohamed2021smart} used smart farming and remote sensing for agricultural decision support. Advantage: improves digital farm management; limitation: does not address seasonal ConvLSTM-based rice yield prediction.
+
+\item Sah et al. \cite{sah2024rice} used SAR and optical remote sensing data for rice yield prediction. Advantage: satellite indicators improve crop monitoring; limitation: transfer learning and seasonal image-sequence modeling are limited.
+
+\item De Clercq and Mahdi \cite{de2024feasibility} studied district-level rice yield prediction in India using climate reanalysis and machine learning. Advantage: supports district-scale prediction; limitation: mainly depends on tabular climate variables.
+
+\item Sahoo et al. \cite{sahoo2024advanced} predicted rice yield gaps under climate uncertainty using machine learning. Advantage: captures climate-risk effects; limitation: does not fuse satellite image sequences with optimized tabular features.
+
+\item Sulistya et al. \cite{sulistya2024prediction} applied ensemble learning for rice production and yield forecasting. Advantage: improves prediction through ensemble methods; limitation: deep spat-temporal representation learning is limited.
+
+\item Shi et al. \cite{shi2015convolutional} introduced ConvLSTM for precipitation nowcasting. Advantage: models spatial and temporal dependencies together; limitation: not designed specifically for crop yield prediction.
+
+\item Bassah et al. \cite{bassah2025forecasting} used ConvLSTM for environmental water-level forecasting. Advantage: shows ConvLSTM strength in environmental sequences; limitation: does not include agricultural feature selection or crop yield modeling.
+
+\item Zhang \cite{zhang2025fire} proposed Fire Salamander Optimization for nature-inspired search. Advantage: supports global optimization; limitation: requires binary adaptation for feature selection.
+
+\item Mai et al. \cite{mai2024adaptive} proposed adaptive metaheuristic optimization for parameter identification. Advantage: improves exploration and convergence; limitation: not applied to rice yield feature selection.
+
+\item Dallah et al. \cite{dallah2025empirical} studied robust range and interquartile-based outlier handling. Advantage: supports robust preprocessing; limitation: does not address spatio-temporal crop prediction.
+\end{itemize}
+
+Although these studies demonstrate progress in machine learning, remote sensing, ConvLSTM modeling, optimization, and robust preprocessing, most of them address these components separately. Limited work integrates leakage-free normalization, adaptive binary feature selection, self-supervised ConvLSTM transfer learning, seasonal satellite image sequences, and tabular-spatial fusion into a unified rice yield prediction framework. This gap motivates the proposed WBTL-ConvLSTM model.
+
+\section{Proposed Methodology}
+
+The overall workflow design is illustrated in Fig.~\ref{fig:architecture}. The architecture diagram represents the original structural design of the \textbf{WBTL-ConvLSTM} Rice Yield Prediction System.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{flowchart..png}
+\caption{Structural Design of the Optimized Spatio-Temporal WBTL-ConvLSTM Rice Yield Prediction System.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{Dataset Description}
+We evaluate the framework using an integrated spatial-agricultural dataset from Tamil Nadu, India, spanning 11 years (2006--2016). The dataset contains 330 observations collected across 10 agricultural districts (Madurai, Theni, Dindigul, Ramanathapuram, Virudhunagar, Sivagangai, Tirunelveli, Thoothukudi, The Nilgiris, and Kanyakumari), with exactly 3 seasons per year (Kharif, Rabi, and Zaid) for each district. Table~\ref{tab:dataset_summary} summarizes the characteristics of the dataset.
+
+\begin{table}[htbp]
+\caption{Dataset Summary Statistics}
+\label{tab:dataset_summary}
+\centering
+\begin{tabular}{ll}
+\toprule
+\textbf{Parameter} & \textbf{Value / Details} \\
+\midrule
+Districts & 10 Tamil Nadu districts \\
+Temporal Range & Years 2006 to 2016 \\
+Row Observations & 330 district-year-season rows \\
+Formatted Samples & 110 district-year seasonal samples \\
+Cropping Seasons & 3 (Kharif, Rabi, Zaid) \\
+Satellite Bands & 4 (NDVI, EVI, LST\_Day, Rainfall) \\
+Image Patch Resolution & $32 \times 32$ pixels \\
+Row Image Tensor Shape & $(330, 32, 32, 4)$ \\
+Final Image Sequence Shape & $(110, 3, 32, 32, 4)$ \\
+Tabular Tensor Shape & $(110, 3, 11)$ \\
+Yield Target Variable & Rice crop yield (kg/ha) \\
+Excluded Columns & Area, Production, Yield (leakage prevention) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To model real spatial contexts, we collect GEE GeoTIFF satellite files corresponding to the 330 observations. The GEE dataset contains four bands: NDVI, EVI, LST\_Day, and Rainfall. For each district, year, and season, these 4 bands are exported as spatial GeoTIFF files, yielding exactly $10 \times 11 \times 3 \times 4 = 1320$ expected valid TIFF files. During GEE processing, 2 extra duplicate files (prefixed with "Copy of ") were detected and successfully ignored, resulting in 0 missing files. Target-related columns (Area, Production, and Yield) are completely excluded from the dataset during feature selection and model training, leaving only the crop yield (kg/ha) as the target variable $y$.
+
+\subsection{Spatial Image Processing}
+The 1320 raw GeoTIFF files are processed to extract spatial representation features:
+\begin{enumerate}
+\item \textbf{Spatial Statistics Extraction}: For each image, 7 spatial statistics are extracted:
+\begin{equation}
+\mathbf{S} = [ \text{mean}, \text{std}, \text{min}, \text{max}, \text{median}, P_{25}, P_{75} ]
+\end{equation}
+yielding 28 spatial statistical features (7 stats $\times$ 4 bands) per District-Year-Season combination.
+\item \textbf{Patch Standardization and Resizing}: Each raw GeoTIFF band is resized to a fixed patch of size $32 \times 32$ using bilinear interpolation. Missing boundary pixels (NaN values) are filled with the mean of the valid pixels in that image.
+\end{enumerate}
+This module generates a spatial features file and a spatial image tensor $\mathcal{X}_{\text{image\_row}}$ of shape $(330, 32, 32, 4)$, where channels are ordered as NDVI, EVI, LST\_Day, and Rainfall.
+
+\subsection{Normalization and Leakage-Free Preprocessing}
+To construct robust inputs, spatial-agricultural preprocessing includes a Relative Interquartile Normalization (RIN)-inspired robust scaling where applicable \cite{dallah2025empirical}:
+\begin{equation}
+X_{\text{norm}} = \frac{X - Q_1}{Q_3 - Q_1}
+\label{eq:rin}
+\end{equation}
+where $X$ is the raw feature vector, $Q_1$ is the 25th percentile, and $Q_3$ is the 75th percentile of the corresponding feature values. RIN-style scaling is used as the robust preprocessing concept, while the final supervised experiments apply fold-wise scaler fitting to ensure leakage-free evaluation. For the final model training, we apply a leakage-free fold-wise standardization:
+\begin{itemize}
+\item Tabular features are normalized using training-fold statistics only. Relative Interquartile Normalization or robust scaling is applied to these agricultural features.
+\item Image channels are standardized using the training-fold mean ($\mu_{\text{tr}}$) and standard deviation ($\sigma_{\text{tr}}$). Satellite images are channel-wise normalized using only training image statistics.
+\item Target yield scaling is fitted strictly using training-fold statistics only.
+\item Validation and holdout test data are transformed using training-fold parameters only; validation and test data must never be used to fit scalers.
+\end{itemize}
+
+\subsection{Self-Adaptive Binary Salamander Optimization Algorithm}
+The spatial statistics features are merged with the original tabular features on District, Year, and Season. Categorical fields (District, Season, Soil Type) are dummy encoded, expanding the search space to 59 tabular features. 
+
+The feature selection is optimized using SA-BSOA configured with a population size of $P = 20$, maximum iterations of $T = 25$, and a search space of 59 dimensions. Each candidate solution in BSOA is represented as a binary vector:
+\begin{equation}
+s_j = \begin{cases} 
+1, & \text{if feature } j \text{ is selected} \\
+0, & \text{otherwise}
+\end{cases}
+\end{equation}
+The fitness function uses Ridge Regression under 5-Fold GroupKFold cross-validation split by Year to evaluate candidate subsets, basing fitness on validation prediction performance. 
+
+To prevent search stagnation and avoid premature convergence during feature selection, we propose a diversity-guided self-adaptive exploration parameter $\alpha_t$ based on the population's Coefficient of Variation (CV) of fitness values:
+\begin{equation}
+\text{CV}_t = \frac{\sigma(\text{Fitness})}{\mu(\text{Fitness}) + \epsilon}
+\label{eq:cv}
+\end{equation}
+The explorer step size $\alpha_t$ dynamically adjusts at iteration $t$ as:
+\begin{equation}
+\alpha_t = 2 \cdot \left(1 - \frac{t}{T}\right) \cdot \gamma_t
+\end{equation}
+where $T$ represents the maximum iteration limit and $\gamma_t$ is the proposed population diversity multiplier:
+\begin{equation}
+\gamma_t = \begin{cases} 
+2.0, & \text{if } \text{CV}_t < 0.05 \\
+1.0, & \text{otherwise}
+\end{cases}
+\end{equation}
+If the fitness CV falls below $0.05$ (indicating population convergence and potential stagnation), $\gamma_t$ doubles the step parameter, forcing exploration of distant feature combinations in the search space. The diversity multiplier improves exploration and avoids premature convergence. The algorithm successfully reduces the input feature space to \textbf{11 optimized features}, as listed in Table~\ref{tab:selected_features}, which are used by the tabular branch.
+
+\begin{table}[htbp]
+\caption{Optimized Tabular Features Selected by SA-BSOA}
+\label{tab:selected_features}
+\centering
+\begin{tabular}{ll}
+\toprule
+\textbf{No.} & \textbf{Selected Feature Name} \\
+\midrule
+1 & Fertilizer \\
+2 & EVI\_max \\
+3 & District\_Dindigul \\
+4 & District\_Madurai \\
+5 & District\_The Nilgiris \\
+6 & District\_Tirunelveli \\
+7 & Soil Type\_Alluvial Soil \\
+8 & Soil Type\_Black Soil \\
+9 & Soil Type\_Clay Loam \\
+10 & Soil Type\_Coastal Alluvium \\
+11 & Soil Type\_Red Sandy Loam \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Transfer-Learning-Based WBTL-ConvLSTM Architecture}
+To exploit sequential temporal dependencies and solve the single-time-step ConvLSTM limitation, we group the 330 row-level records into 110 District-Year samples. Each sample contains 3 chronological seasonal time steps: Kharif, Rabi, and Zaid. This formatting yields the final spatiotemporal datasets:
+\begin{itemize}
+\item \textbf{Image Tensor ($\mathcal{X}_{\text{image}}$)}: shape $(110, 3, 32, 32, 4)$
+\item \textbf{Tabular Tensor ($\mathcal{X}_{\text{tabular}}$)}: shape $(110, 3, 11)$
+\item \textbf{Target Yield ($y$)}: shape $(110,)$ representing the annual district yield.
+\end{itemize}
+
+The prediction model uses a two-branch late-fusion architecture:
+\begin{enumerate}
+\item \textbf{Satellite Image Branch}: Processes the temporal sequence of spatial patches $\mathcal{X}_{\text{image}} = (3, 32, 32, 4)$ using a ConvLSTM2D layer with 64 filters and a $2 \times 2$ kernel size. The spatiotemporal memory cells process the seasonal transition of vegetation, temperature, and rainfall. ConvLSTM is used on real satellite image sequences, not artificial feature grids, showing true spatio-temporal learning.
+\item \textbf{Spatial CBAM Attention}: We apply CBAM spatial attention to the ConvLSTM output. We compute average-pooled and max-pooled channels, concatenate them, apply a $3\times3$ Conv2D layer with a sigmoid activation, and multiply the output with the ConvLSTM feature map. The output is stabilized via Batch Normalization and flattened using GlobalAveragePooling2D to yield a 64-dimensional feature vector.
+\item \textbf{Tabular Feature Branch}: Maps the aligned sequence of tabular inputs $\mathcal{X}_{\text{tabular}} = (3, 11)$ using an LSTM layer with 64 hidden units, followed by a Multi-Head Self-Attention block (4 heads, key dimension 16) and a Dense layer of 64 units to yield a 64-dimensional tabular representation.
+\item \textbf{Fusion Block with Residual Tabular Bypass}: Concatenates the image and tabular features. The fused representation passes through two dense layers (128 and 64 units) regularized with L2 weight decay ($10^{-4}$) and Dropout (0.20). Finally, we concatenate the tabular representation directly to the pre-prediction layer as a residual skip-connection, mapping to a single predicted yield output via a linear Dense unit.
+\end{enumerate}
+
+To prevent overfitting on the 110 District-Year samples, we pretrain the ConvLSTM layers on an unsupervised pretext reconstruction task:
+\begin{enumerate}
+\item \textbf{Pretext ConvLSTM Autoencoder}: An Autoencoder is constructed where the encoder is a ConvLSTM2D layer and the decoder consists of another ConvLSTM2D layer followed by a TimeDistributed Conv2D reconstruction layer.
+\item \textbf{Self-Supervised Pretraining}: The autoencoder is trained for 20 epochs strictly on the train/validation split (years 2006--2014) to minimize reconstruction MSE loss. The holdout years (2015--2016) are excluded from the pretraining process to prevent information leakage.
+\item \textbf{Weight Transfer \& Fine-Tuning}: The pretrained encoder weights are transferred to the ConvLSTM2D layer of the final predictor. Training proceeds in two stages. In Stage 1, the transferred ConvLSTM cell weights are frozen, and the fusion head is trained for 12 epochs. In Stage 2, the ConvLSTM weights are unfrozen, and the entire network is fine-tuned using a lower learning rate ($0.0005$), Huber loss, and a Taylor learning rate scheduler. This satisfies the ``Weighted Balanced Transfer Learning'' part of the system design.
+\end{enumerate}
+
+\subsection{Weighted Balanced Learning}
+To handle yield-range imbalance and target skewness, we apply sample weighting during the supervised training phase. Higher weights are assigned to underrepresented or extreme yield ranges, thereby reducing bias toward dominant yield ranges and improving model sensitivity across the entire yield distribution. This weighting strategy forms the weighted balanced component of the proposed WBTL-ConvLSTM framework.
+
+\section{Mathematical Formulation}
+To facilitate clarity, this section distinguishes between standard, adopted mathematical formulations and the novel formulations proposed as part of this study's core contributions.
+
+\subsection{Adopted Formulations (Standard / Literature)}
+
+\subsubsection{ConvLSTM Cell State Formulations}
+The standard spatiotemporal memory update equations inside the ConvLSTM2D cell are defined as:
+\begin{equation}
+i_t = \sigma(W_{xi} * X_t + W_{hi} * H_{t-1} + W_{ci} \circ C_{t-1} + b_i)
+\end{equation}
+\begin{equation}
+f_t = \sigma(W_{xf} * X_t + W_{hf} * H_{t-1} + W_{cf} \circ C_{t-1} + b_f)
+\end{equation}
+\begin{equation}
+C_t = f_t \circ C_{t-1} + i_t \circ \tanh(W_{xc} * X_t + W_{hc} * H_{t-1} + b_c)
+\end{equation}
+\begin{equation}
+o_t = \sigma(W_{xo} * X_t + W_{ho} * H_{t-1} + W_{co} \circ C_t + b_o)
+\end{equation}
+\begin{equation}
+H_t = o_t \circ \tanh(C_t)
+\end{equation}
+where $X_t$ denotes the satellite image input at time step $t$, $H_t$ denotes the hidden state, and $C_t$ denotes the memory cell state. The gates $i_t$, $f_t$, and $o_t$ represent the input gate, forget gate, and output gate, respectively. The terms $W_x$, $W_h$, and $W_c$ denote learnable convolutional kernels connected to the input, hidden state, and cell state, while $b$ denotes the bias term. The operator $*$ represents two-dimensional convolution, $\circ$ represents element-wise multiplication, $\sigma$ is the sigmoid activation function, and $\tanh$ is the hyperbolic tangent activation function. These gates control how seasonal satellite information from Kharif, Rabi, and Zaid is retained, forgotten, and propagated for final rice yield prediction.
+
+\subsection{Proposed Novel Formulations (Original Contributions)}
+
+\subsubsection{Proposed Spatiotemporal Pretext Autoencoder Reconstruction Loss}
+To achieve spatiotemporal transfer learning, we pretrain the ConvLSTM layers on a self-supervised reconstruction task over the temporal sequence of GEE spatial patches. The reconstruction loss is defined as:
+\begin{equation}
+\begin{aligned}
+L_{\text{pretext}} =
+\frac{1}{N T_s R C B}
+\sum_{i=1}^{N}\sum_{t=1}^{T_s}
+\sum_{r=1}^{R}\sum_{c=1}^{C}\sum_{b=1}^{B}
+\\
+\times
+\left(
+X_{i,t,r,c,b} -
+\hat{X}_{i,t,r,c,b}
+\right)^2
+\end{aligned}
+\label{eq:pretext}
+\end{equation}
+In Eq.~\ref{eq:pretext}, $N$ denotes the number of district-year samples, $T_s$ denotes the number of seasonal time steps, $R$ and $C$ represent the spatial height and width of each satellite patch, and $B$ denotes the number of satellite bands. The term $X_{i,t,r,c,b}$ represents the original normalized satellite value for sample $i$, season $t$, spatial location $(r,c)$, and band $b$, while $\hat{X}_{i,t,r,c,b}$ represents the reconstructed value generated by the ConvLSTM autoencoder.
+
+\subsubsection{Proposed Sample Yield Range Weighting}
+To address target yield skewness and stabilize model prediction on outlier years, we propose a yield-range sample weighting strategy. The sample weight $w_i$ for sample $i$ is defined as:
+\begin{equation}
+w_i = \begin{cases} 
+1.5, & \text{if } y_i < Q_{25} \text{ or } y_i > Q_{75} \\
+1.0, & \text{otherwise}
+\end{cases}
+\label{eq:weights}
+\end{equation}
+where $Q_{25}$ and $Q_{75}$ represent the first and third quartiles of target yield values inside the training fold.
+
+\subsubsection{Proposed Loss Function}
+The predictor network minimizes the weighted Huber loss defined as:
+\begin{equation}
+L_{\text{Huber}} = \frac{1}{N} \sum_{i=1}^{N} w_i \cdot \mathcal{H}(y_i - \hat{y}_i)
+\end{equation}
+where $\mathcal{H}(e)$ is the standard Huber loss function, $y_i$ is the actual crop yield, $\hat{y}_i$ is the predicted yield, and $w_i$ is the sample weight.
+
+\subsubsection{Proposed Taylor Learning Rate Scheduler}
+During fine-tuning (Stage 2), the learning rate dynamically scales at epoch $t$ relative to the total epoch limit $E$ as:
+\begin{equation}
+\eta_t = \eta_0 \cdot \left(1.0 - \left(\frac{t}{E}\right) + \frac{1}{2}\left(\frac{t}{E}\right)^2\right)
+\end{equation}
+where $\eta_0$ is the initial learning rate set to $0.0005$, and $E=50$ is the total fine-tuning epoch count. The scheduler gradually adjusts the learning rate to improve convergence stability.
+
+The proposed training objective is also motivated by recent studies on loss-function scaling and optimization stability. Logarithmic and weighted loss formulations have been shown to improve reconstruction and sparse prediction tasks \cite{cho2025logarithmic, shkel2017universal, klinton2025interaction}. In addition, Taylor-series approximations provide a mathematical basis for smooth iterative update scheduling and learning-rate adaptation \cite{fosso2008applications, hicke2025introduction}.
+
+\section{Experimental Setup}
+The proposed framework was evaluated using the integrated spatial-agricultural dataset from Tamil Nadu, India. The dataset consists of 110 District-Year samples. To prevent temporal data leakage and ensure realistic validation, the dataset was split into:
+\begin{enumerate}
+\item \textbf{Train/Validation Split (2006--2014)}: 90 samples used for 5-Fold GroupKFold cross-validation grouped by Year.
+\item \textbf{Holdout Test Split (2015--2016)}: 20 samples held out for final independent evaluation.
+\end{enumerate}
+Table~\ref{tab:validation_protocol} outlines the validation parameters. To prevent data leakage, all features and target scalers are fitted strictly on training folds and applied to validation/test folds. We apply sample range weighting to the training fold yields to balance predictions on outlier tail yields. Model performance is evaluated using MAE, RMSE, $R^2$ Score, and MAPE. All baseline models were evaluated under the same train/validation and holdout split using the same leakage-free preprocessing protocol.
+
+\begin{table}[htbp]
+\caption{Validation Protocol Parameters}
+\label{tab:validation_protocol}
+\centering
+\begin{tabular}{ll}
+\toprule
+\textbf{Parameter} & \textbf{Value / Protocol} \\
+\midrule
+Validation Method & 5-Fold GroupKFold cross-validation \\
+Grouping Variable & Year \\
+Train/Validation Range & Years 2006 to 2014 (90 samples) \\
+Holdout Test Range & Years 2015 to 2016 (20 samples) \\
+Fold-wise Scaling & Fitted strictly on training fold only \\
+Autoencoder Pretraining & Restricted to years 2006--2014 \\
+Random Seed & 42 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Evaluation Metrics}
+The predictive performance is assessed using standard regression metrics, defined as follows:
+
+\begin{equation}
+\text{MAE} = \frac{1}{n} \sum_{i=1}^{n} |y_i - \hat{y}_i|
+\end{equation}
+\begin{equation}
+\text{RMSE} = \sqrt{\frac{1}{n} \sum_{i=1}^{n} (y_i - \hat{y}_i)^2}
+\end{equation}
+\begin{equation}
+R^2 = 1 - \frac{\sum_{i=1}^{n} (y_i - \hat{y}_i)^2}{\sum_{i=1}^{n} (y_i - \bar{y})^2}
+\end{equation}
+\begin{equation}
+\text{MAPE} = \frac{100}{n} \sum_{i=1}^{n} \left| \frac{y_i - \hat{y}_i}{y_i} \right|
+\end{equation}
+
+Since rice yield prediction is a regression problem, approximate prediction accuracy is defined using the percentage metric:
+\begin{equation}
+\text{Prediction Accuracy} = 100 - \text{MAPE}
+\end{equation}
+
+\section{Results and Discussion}
+
+\subsection{Feature Selection Results}
+Running the proposed SA-BSOA feature selection algorithm on the 59-dimensional dummy-encoded tabular features reduced the input space to 11 optimized features. The optimization convergence curve of the proposed SA-BSOA algorithm is illustrated in Fig.~\ref{fig:bsoa_conv}. The population fitness score decreases rapidly from 0.0465 to 0.0229 during the first 16 iterations, demonstrating the efficacy of the self-adaptive step multiplier in escaping local minima. Since the fitness objective is error-based, a lower fitness value indicates a better feature subset.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.78\linewidth]{bsoa_convergence.png}
+\caption{Fitness convergence curve of the proposed SA-BSOA feature selection algorithm across 25 iterations.}
+\label{fig:bsoa_conv}
+\end{figure}
+
+\subsection{Comparative Analysis}
+We compare the proposed spatiotemporal two-branch fusion model against deep learning baselines (CNN, LSTM, GRU, Transformer) and classical regressors under the exact same validation protocol on the holdout test set (Table~\ref{tab:comparison}).
+
+Since rice yield prediction is a regression problem, approximate prediction accuracy is defined using the percentage metric $100-\text{MAPE}$. The proposed WBTL-ConvLSTM model achieved an MAE of 6.9311 kg/ha, RMSE of 9.2094 kg/ha, $R^2$ of 0.9936, MAPE of 0.2296\%, and approximate prediction accuracy of 99.77\% on the 2015--2016 holdout test set.
+
+\begin{table}[!t]
+\caption{Performance Comparison on the Holdout Test Set (2015--2016)}
+\label{tab:comparison}
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model} & \textbf{MAE (kg/ha)} & \textbf{RMSE (kg/ha)} & \textbf{R$^2$ Score} \\
+\midrule
+\textbf{Proposed WBTL-ConvLSTM} & \textbf{6.9311} & \textbf{9.2094} & \textbf{0.9936} \\
+GRU Tabular-only & 9.6904 & 12.3985 & 0.9884 \\
+LSTM Tabular-only & 13.5751 & 16.1542 & 0.9804 \\
+Transformer & 17.2367 & 21.5646 & 0.9650 \\
+CNN Image-only & 84.0497 & 86.6976 & 0.4349 \\
+XGBoost & 65.9363 & 86.8424 & 0.4330 \\
+Random Forest & 74.5260 & 95.3930 & 0.3158 \\
+LightGBM & 97.2407 & 116.2999 & -0.0170 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+\FloatBarrier
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\linewidth]{model_comparison_rmse.png}
+\caption{Holdout RMSE performance comparison across deep learning and classical baseline models.}
+\label{fig:model_rmse}
+\end{figure}
+\FloatBarrier
+
+The proposed model achieved the best performance among the compared models on the prepared Tamil Nadu rice yield dataset (Fig.~\ref{fig:model_rmse}). Fusing the temporal sequence of GEE spatial patches and tabular features allows the network to learn joint spatiotemporal patterns, explaining approximately 99.36\% of yield variance. Leakage-prone columns such as Area, Production, and Yield were excluded from inputs.
+
+\subsection{Ablation Study}
+To evaluate the contribution of each module, we perform ablation experiments by removing individual components of our proposed model (Table~\ref{tab:ablation}).
+
+\begin{table}[!t]
+\caption{Ablation Study Results on Holdout Test Set}
+\label{tab:ablation}
+\centering
+\scriptsize
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+\textbf{Model Configuration} & \textbf{MAE (kg/ha)} & \textbf{RMSE (kg/ha)} & \textbf{R$^2$ Score} \\
+\midrule
+\textbf{Proposed WBTL-ConvLSTM (Full)} & \textbf{6.9311} & \textbf{9.2094} & \textbf{0.9936} \\
+Without Transfer Learning & 15.4875 & 19.2700 & 0.9721 \\
+Without Taylor LR & 25.3800 & 33.1150 & 0.9175 \\
+Without SA-BSOA (Uses 59 features) & 35.6590 & 41.7225 & 0.8691 \\
+Without satellite image branch & 9.3548 & 11.5701 & 0.9899 \\
+Without tabular branch & 92.5474 & 95.8357 & 0.3094 \\
+Without sample weighting & 16.4677 & 21.3003 & 0.9659 \\
+Without Attention & 35.6160 & 41.5431 & 0.8702 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+\FloatBarrier
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\linewidth]{ablation_rmse.png}
+\caption{Holdout RMSE impact across the ablation configurations of the proposed framework.}
+\label{fig:ablation_rmse}
+\end{figure}
+\FloatBarrier
+\FloatBarrier
+
+The ablation results show that the SA-BSOA feature selection is highly critical; excluding it (using all 59 features) drops the $R^2$ score to $0.8691$ (Fig.~\ref{fig:ablation_rmse}). Furthermore, removing the tabular branch drops the $R^2$ score to $0.3094$, and removing the attention blocks drops it to $0.8702$, demonstrating the importance of joint branch modeling, feature selection, and temporal attention. The ablation study indicates that:
+\begin{itemize}
+\item \textbf{Transfer Learning} provides critical spatiotemporal weight initialization, reducing validation error.
+\item \textbf{Taylor LR Scheduler} maintains optimization stability and prevents early divergence.
+\item \textbf{SA-BSOA} eliminates noisy tabular dimensions, significantly boosting regression accuracy.
+\item \textbf{Satellite Image Branch} incorporates spatial vegetation, temperature, and rainfall trends.
+\item \textbf{Tabular Branch} provides localized bias baselines (soil boundaries and management conditions).
+\item \textbf{Sample Weighting} reduces bias toward dominant crop ranges.
+\item \textbf{Attention Mechanism} highlights critical crop health regions and temporal sequence dependencies.
+\end{itemize}
+
+\FloatBarrier
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\linewidth]{actual_vs_predicted.png}
+\caption{Scatter plot of actual versus predicted rice yield on the holdout test set.}
+\label{fig:actual_vs_pred}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.70\linewidth]{residual_plot.png}
+\caption{Residual distribution plot on the holdout test set.}
+\label{fig:residuals}
+\end{figure}
+
+By removing leakage-prone input columns such as Area, Production, and Yield, grouping seasonal records, and using a Year-grouped validation split, the validation strategy reduces the risk of data leakage. The holdout performance supports the robustness of the model (Fig.~\ref{fig:actual_vs_pred}, Fig.~\ref{fig:residuals}). The high holdout performance may be attributed to two factors: first, district and soil-type dummy features provide a strong regional baseline; second, satellite image sequences provide seasonal vegetation, temperature, and rainfall information that helps correct yield estimates. However, this performance should be interpreted within the prepared Tamil Nadu dataset and the limited 2015--2016 holdout setting.
+
+\section{Limitations}
+The proposed model is computationally heavier than classical tabular models due to the spatiotemporal ConvLSTM network. Additionally, the dataset is limited to 10 Tamil Nadu districts. The holdout test set is small, consisting of years 2015--2016. External validation is required to establish generalization on larger datasets. More crop years and more Indian states should be included in future work. Finally, higher-resolution satellite imagery (such as Sentinel-2 or Landsat-8) may improve spatial learning and capture sub-field variations. Another limitation is that the transfer learning stage is self-supervised on the same regional dataset rather than pretrained on a large external agricultural image dataset. The satellite patches are district-level representations and do not include field-level crop masks, which may limit fine-grained spatial interpretation.
+
+\section{Conclusion and Future Work}
+This paper presented an optimized seasonal spatiotemporal crop prediction framework using Weighted Balanced Transfer Learning ConvLSTM (WBTL-ConvLSTM) and SA-BSOA. By pretraining the ConvLSTM layers on an unsupervised autoencoder pretext task using GEE satellite image sequences, the framework learns rich environmental representations. The proposed WBTL-ConvLSTM model achieved an MAE of 6.9311 kg/ha, RMSE of 9.2094 kg/ha, $R^2$ of 0.9936, MAPE of 0.2296\%, and approximate prediction accuracy of 99.77\% under holdout test splits, outperforming the compared classical machine learning and deep learning baselines.
+
+Future work will expand the model to larger multi-state crop yield prediction tasks. We plan to incorporate higher-resolution imagery, include additional agricultural states, and perform independent external validation.
+
+\vspace{-4pt}
+\begin{thebibliography}{00}
+\setlength{\itemsep}{0pt}
+\setlength{\parskip}{0pt}
+
+\bibitem{mohamed2021smart} E. S. Mohamed et al., ``Smart farming for improving agricultural management,'' \textit{The Egyptian Journal of Remote Sensing and Space Sciences}, vol. 24, no. 3, pp. 971--981, 2021. DOI: \href{https://doi.org/10.1016/j.ejrs.2021.08.007}{10.1016/j.ejrs.2021.08.007}
+
+\bibitem{sah2024rice} S. Sah et al., ``Rice yield prediction through integration of biophysical parameters with SAR and optical remote sensing data using machine learning models,'' \textit{Scientific Reports}, vol. 14, p. 72624, 2024. DOI: \href{https://doi.org/10.1038/s41598-024-72624-4}{10.1038/s41598-024-72624-4}
+
+\bibitem{de2024feasibility} D. De Clercq and A. Mahdi, ``Feasibility of machine learning-based rice yield prediction in India at the district level using climate reanalysis data,'' \textit{Journal of Agricultural Science}, 2024. DOI: \href{https://doi.org/10.2139/ssrn.4772534}{10.2139/ssrn.4772534}
+
+\bibitem{sahoo2024advanced} S. Sahoo et al., ``Advanced prediction of rice yield gaps under climate uncertainty using machine learning techniques in Eastern India,'' \textit{Journal of Agriculture and Food Research}, vol. 18, p. 101424, 2024. DOI: \href{https://doi.org/10.1016/j.jafr.2024.101424}{10.1016/j.jafr.2024.101424}
+
+\bibitem{sulistya2024prediction} Y. I. Sulistya et al., ``Prediction and analysis of rice production and yields using ensemble learning techniques,'' \textit{ILKOM Jurnal Ilmiah}, vol. 16, no. 2, pp. 115--124, 2024. DOI: \href{https://doi.org/10.33096/ilkom.v16i2.1948.115-124}{10.33096/ilkom.v16i2.1948.115-124}
+
+\bibitem{shi2015convolutional} X. Shi et al., ``Convolutional LSTM network: A machine learning approach for precipitation nowcasting,'' in \textit{Advances in Neural Information Processing Systems}, 2015, pp. 802--810. URL: \url{https://arxiv.org/abs/1506.04214}
+
+\bibitem{bassah2025forecasting} R. Bassah et al., ``Forecasting water levels using the ConvLSTM algorithm in the Everglades, USA,'' \textit{Journal of Hydrology}, vol. 652, p. 132195, 2025. DOI: \href{https://doi.org/10.1016/j.jhydrol.2024.132195}{10.1016/j.jhydrol.2024.132195}
+
+\bibitem{lundberg2017unified} S. M. Lundberg and S.-I. Lee, ``A unified approach to interpreting model predictions,'' in \textit{Advances in Neural Information Processing Systems}, 2017, pp. 4765--4774. URL: \url{https://proceedings.neurips.cc/paper/2017/hash/709f3894755d5e54302c7b2a5f57f508-Abstract.html}
+
+\bibitem{albawi2017understanding} S. Albawi et al., ``Understanding of a convolutional neural network,'' in \textit{International Conference on Engineering and Technology (ICET)}, 2017, pp. 1--6. DOI: \href{https://doi.org/10.1109/ICEngTechnol.2017.8308186}{10.1109/ICEngTechnol.2017.8308186}
+
+\bibitem{xing2026agentic} Y. Xing et al., ``Agentic vision framework for real-time manufacturing contamination detection using patch-based lightweight convolutional neural networks,'' \textit{Sensors}, vol. 26, p. 731, 2026. DOI: \href{https://doi.org/10.3390/signals7020021}{10.3390/signals7020021}
+
+\bibitem{zhang2025fire} J. Zhang, ``Fire Salamander Optimization Algorithm,'' \textit{Journal of Heuristics}, 2025. DOI: \href{https://doi.org/10.22266/ijies2025.0831.35}{10.22266/ijies2025.0831.35}
+
+\bibitem{mai2024adaptive} C. Mai et al., ``An adaptive snake optimization algorithm incorporating Subtraction-Average-Based Optimizer for photovoltaic cell parameter identification,'' \textit{Heliyon}, vol. 10, no. 15, p. e35382, 2024. DOI: \href{https://doi.org/10.1016/j.heliyon.2024.e35382}{10.1016/j.heliyon.2024.e35382}
+
+\bibitem{santos2024shapley} M. R. Santos et al., ``SHapley Additive exPlanations for efficient feature selection in rolling bearing fault diagnosis,'' \textit{Machine Learning and Knowledge Extraction}, vol. 6, no. 1, pp. 316--341, 2024. DOI: \href{https://doi.org/10.3390/make6010016}{10.3390/make6010016}
+
+\bibitem{xu2025multi} X. Xu and B. Li, ``Multi scale supervised entropy weighted binary pattern for texture classification,'' \textit{Pattern Recognition Letters}, 2025. DOI: \href{https://doi.org/10.1038/s41598-025-11245-x}{10.1038/s41598-025-11245-x}
+
+\bibitem{dallah2025empirical} D. Dallah et al., ``Empirical Evaluation of the Relative Range for Detecting Outliers,'' \textit{Entropy}, vol. 27, no. 7, p. 731, 2025. DOI: \href{https://doi.org/10.3390/e27070731}{10.3390/e27070731}
+
+\bibitem{cho2025logarithmic} J. Cho, ``Logarithmic Scaling of Loss Functions for Enhanced Self-Supervised Accelerated MRI Reconstruction,'' \textit{Diagnostics}, vol. 15, no. 23, p. 2993, 2025. DOI: \href{https://doi.org/10.3390/diagnostics15232993}{10.3390/diagnostics15232993}
+
+\bibitem{shkel2017universal} Y. Shkel, M. Raginsky, and S. Verdu, ``Universal lossy compression under logarithmic loss,'' \textit{IEEE Transactions on Information Theory}, vol. 63, no. 8, pp. 5180-5192, 2017. DOI: \href{https://doi.org/10.1109/ISIT.2017.8006710}{10.1109/ISIT.2017.8006710}
+
+\bibitem{klinton2025interaction} B. Klinton, C. Bell, and F. Olaoye, ``The Interaction of Data Augmentation and Loss Functions: A Comparative Study of Focal Loss and Weighted Binary Cross-Entropy in Sparse Stroke CT Datasets,'' \textit{Journal of Diagnostics}, 2026. DOI: \href{https://doi.org/10.1109/ICAECT68478.2026.11426059}{10.1109/ICAECT68478.2026.11426059}
+
+\bibitem{fosso2008applications} J. Fosso-Tande, ``Applications of Taylor Series Expansion,'' Department of Physics and Astronomy, University of Tennessee, 2008. URL: \url{http://sces.phys.utk.edu/~moreo/mm08/fosso.pdf}
+
+\bibitem{hicke2025introduction} M. Hicke, ``An introduction to Taylor series and their applications: from proving Euler's formula to computing pi,'' \textit{Parabola}, vol. 61, no. 1, 2025. URL: \url{https://www.parabola.unsw.edu.au/files/articles/2020-2029/volume-61-2025/issue-1/vol61_no1_1.pdf}
+
+\end{thebibliography}
+
+\end{document}

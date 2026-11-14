@@ -1,0 +1,75 @@
+==================================================================
+ STEP 1: TEST ALL 10 DISTRICTS FOR 2026 KHARIF (LIVE GEE)
+==================================================================
+District: Dindigul       | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 17 | NDVI: 0.4398 | EVI: 0.4045 | LST: 31.11 C | Rain: 54.05 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Madurai        | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 31 | NDVI: 0.4027 | EVI: 0.3856 | LST: 33.3 C | Rain: 63.57 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Theni          | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 13 | NDVI: 0.5585 | EVI: 0.3991 | LST: 27.14 C | Rain: 147.71 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Kanyakumari    | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 8  | NDVI: 0.4473 | EVI: 0.3735 | LST: 25.82 C | Rain: 157.14 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Ramanathapuram | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 57 | NDVI: 0.0839 | EVI: 0.1658 | LST: 36.1 C | Rain: 12.98 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Sivagangai     | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 62 | NDVI: 0.3477 | EVI: 0.3181 | LST: 34.25 C | Rain: 39.55 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: The Nilgiris   | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 5  | NDVI: 0.5557 | EVI: 0.4539 | LST: 22.79 C | Rain: 125.14 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Thoothukudi    | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 59 | NDVI: 0.1447 | EVI: 0.1472 | LST: 36.22 C | Rain: 29.68 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Tirunelveli    | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 15 | NDVI: 0.319 | EVI: 0.2697 | LST: 32.19 C | Rain: 90.26 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+District: Virudhunagar   | Year: 2026 | Season: Kharif | Range: 2026-06-01 to 2026-09-30
+  S2 count: 22 | NDVI: 0.2759 | EVI: 0.2722 | LST: 35.07 C | Rain: 79.18 mm
+  Status: success (Live Satellite Data (GEE Sentinel-2 / MODIS / CHIRPS))
+
+==================================================================
+ STEP 2: TEST DINDIGUL 2025 RABI (AUTOMATIC YEAR CROSSING)
+==================================================================
+District: Dindigul | Year: 2025 | Season: Rabi
+Date Range: 2025-10-01 to 2026-01-31
+S2 count: 36
+NDVI: 0.5486 | EVI: 0.5186 | LST: 26.55 C | Rain: 428.24 mm
+Status: success
+
+==================================================================
+ STEP 3: TEST HISTORICAL DINDIGUL 2006 KHARIF (DATASET LOOKUP)
+==================================================================
+District: Dindigul | Year: 2006 | Season: Kharif
+Is Historical Training Record: True
+NDVI: 0.4851 | EVI: 0.648 | LST: 36.18 C | Rain: 551.18 mm
+Status: success
+
+==================================================================
+ STEP 4: TEST FULL PREDICTION PIPELINE (ModelManager.predict)
+==================================================================
+Live 2026 Prediction Result:
+  Predicted Yield: 2592.11 kg/ha
+  Category: Low Yield
+  Satellite Mode: manual
+
+Historical 2006 Prediction Result:
+  Predicted Yield: 2603.37 kg/ha
+  Category: Low Yield
+  Satellite Mode: historical_lookup
+
+=== SUMMARY OF PASSED DISTRICTS ===
+Passed 10 / 10 districts: ['Dindigul', 'Madurai', 'Theni', 'Kanyakumari', 'Ramanathapuram', 'Sivagangai', 'The Nilgiris', 'Thoothukudi', 'Tirunelveli', 'Virudhunagar']

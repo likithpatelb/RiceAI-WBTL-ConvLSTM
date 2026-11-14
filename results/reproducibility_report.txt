@@ -1,0 +1,25 @@
+Rice Yield Prediction Reproducibility Report
+==============================================
+Random Seed: 42
+Dataset Years: 2006 to 2016
+Districts List: ['Dindigul', 'Kanyakumari', 'Madurai', 'Ramanathapuram', 'Sivagangai', 'The Nilgiris', 'Theni', 'Thoothukudi', 'Tirunelveli', 'Virudhunagar']
+Season Definitions: 1=Kharif, 2=Rabi, 3=Zaid
+GEE Satellite Bands: ['NDVI', 'EVI', 'LST_Day', 'Rainfall']
+Image Patch Size: 32x32
+Model Hyperparameters:
+  - ConvLSTM filters: 64
+  - ConvLSTM kernel size: 2x2
+  - LSTM units: 64
+  - Attention Mechanisms: CBAM Spatial Attention + Tabular Sequence Attention
+  - Loss Function: Huber Loss
+  - Optimizer: Adam
+  - Ensemble size: Single Seed Mode for accelerated notebook run
+Validation Method: GroupKFold by Year (2006-2014) + Holdout Years (2015-2016)
+Libraries and Versions:
+  - Python: 3.11.3
+  - Keras: 3.15.0
+  - TensorFlow: 2.21.0
+  - NumPy: 2.4.6
+  - Pandas: 3.0.3
+Leakage Columns Removed: Yield, Area, Production
+==============================================

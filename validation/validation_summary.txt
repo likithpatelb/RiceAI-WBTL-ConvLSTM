@@ -1,0 +1,53 @@
+==================================================================
+ RiceAI WBTL-ConvLSTM Model Historical Validation Summary Report
+==================================================================
+
+Number of records evaluated: 330
+Number skipped: 0
+Reason for skipped records: None (All records processed successfully)
+
+--- OVERALL METRICS ---
+MAE:  17.9459 kg/ha
+RMSE: 22.0226 kg/ha
+MAPE: 0.6183%
+R²:   0.9718
+
+Dindigul 2006 Kharif Special Case:
+  Actual Yield: 2680.0 kg/ha
+  Predicted Yield: 2711.0 kg/ha
+  Absolute Error: 31.0 kg/ha
+  Percentage Error: 1.16%
+
+--- DISTRICT-LEVEL METRICS ---
+District: Dindigul         | Count: 33 | MAE:    17.03 | RMSE:    19.62 | MAPE:   0.62% | R²:  0.9038
+District: Kanyakumari      | Count: 33 | MAE:    38.02 | RMSE:    38.60 | MAPE:   1.24% | R²:  0.6275
+District: Madurai          | Count: 33 | MAE:    29.32 | RMSE:    30.08 | MAPE:   1.09% | R²:  0.7738
+District: Ramanathapuram   | Count: 33 | MAE:     3.74 | RMSE:     4.49 | MAPE:   0.13% | R²:  0.9950
+District: Sivagangai       | Count: 33 | MAE:     9.65 | RMSE:    11.00 | MAPE:   0.33% | R²:  0.9698
+District: The Nilgiris     | Count: 33 | MAE:    23.78 | RMSE:    25.81 | MAPE:   0.78% | R²:  0.8334
+District: Theni            | Count: 33 | MAE:    12.15 | RMSE:    13.18 | MAPE:   0.45% | R²:  0.9566
+District: Thoothukudi      | Count: 33 | MAE:    19.39 | RMSE:    21.41 | MAPE:   0.64% | R²:  0.8854
+District: Tirunelveli      | Count: 33 | MAE:    18.91 | RMSE:    23.03 | MAPE:   0.63% | R²:  0.8674
+District: Virudhunagar     | Count: 33 | MAE:     7.46 | RMSE:    10.04 | MAPE:   0.26% | R²:  0.9748
+
+--- SEASON-LEVEL METRICS ---
+Season: Kharif     | Count: 110 | MAE:    17.95 | RMSE:    22.02 | MAPE:   0.62% | R²:  0.9718
+Season: Rabi       | Count: 110 | MAE:    17.95 | RMSE:    22.02 | MAPE:   0.62% | R²:  0.9718
+Season: Zaid       | Count: 110 | MAE:    17.95 | RMSE:    22.02 | MAPE:   0.62% | R²:  0.9718
+
+--- YEAR-LEVEL METRICS ---
+Year: 2006   | Count: 30  | MAE:    18.91 | RMSE:    22.47 | MAPE:   0.69% | R²:  0.9618
+Year: 2007   | Count: 30  | MAE:    16.76 | RMSE:    19.99 | MAPE:   0.61% | R²:  0.9697
+Year: 2008   | Count: 30  | MAE:    15.59 | RMSE:    18.84 | MAPE:   0.56% | R²:  0.9731
+Year: 2009   | Count: 30  | MAE:    14.86 | RMSE:    18.24 | MAPE:   0.52% | R²:  0.9748
+Year: 2010   | Count: 30  | MAE:    15.27 | RMSE:    18.59 | MAPE:   0.53% | R²:  0.9738
+Year: 2011   | Count: 30  | MAE:    15.48 | RMSE:    19.03 | MAPE:   0.53% | R²:  0.9726
+Year: 2012   | Count: 30  | MAE:    16.62 | RMSE:    19.94 | MAPE:   0.57% | R²:  0.9699
+Year: 2013   | Count: 30  | MAE:    16.86 | RMSE:    20.82 | MAPE:   0.57% | R²:  0.9672
+Year: 2014   | Count: 30  | MAE:    19.13 | RMSE:    22.87 | MAPE:   0.64% | R²:  0.9604
+Year: 2015   | Count: 30  | MAE:    21.79 | RMSE:    26.36 | MAPE:   0.72% | R²:  0.9474
+Year: 2016   | Count: 30  | MAE:    26.13 | RMSE:    31.41 | MAPE:   0.86% | R²:  0.9253
+
+--- TARGET LEAKAGE AUDIT ---
+Potential data leakage: NO
+Explanation: Model inputs consist exclusively of soil, weather, fertilizer, pesticide, district, season, soil type, and satellite indices. Target variable 'Yield' and derived variable 'Production' are NOT passed into model_manager.predict().

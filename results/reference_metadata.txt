@@ -1,0 +1,666 @@
+=== REFERENCE 1 ===
+Metadata: {'/Creator': 'Elsevier', '/CrossMarkDomains[1]': 'elsevier.com', '/CrossmarkMajorVersionDate': '2010-04-23', '/CreationDate--Text': '27th February 2025', '/ElsevierWebPDFSpecifications': '7.0.1', '/robots': 'noindex', '/ModDate': 'D:20250227095344Z', '/Author': 'Raidan Bassah', '/doi': '10.1016/j.jhydrol.2024.132195', '/Keywords': 'Deep learning,Convolutional LSTM,Water-level forecasting,Florida Everglades', '/Producer': 'Acrobat Distiller 8.1.0 (Windows)', '/CreationDate': 'D:20250131082933Z', '/Title': 'Forecasting water levels using the ConvLSTM algorithm in the Everglades, USA', '/Subject': 'Journal of Hydrology, 652 (2025) 132195. doi:10.1016/j.jhydrol.2024.132195', '/CrossMarkDomains[2]': 'sciencedirect.com', '/CrossmarkDomainExclusive': 'true'}
+First Page Snippet:
+Journal of Hydrology 652 (2025) 132195
+Available online 3 January 2025
+0022-1694/© 2025 The Authors. Published by Elsevier B.V. This is an open access article under the CC BY-NC license ( http://creativecommons.org/licenses/by-
+nc/4.0/).
+Research papers
+Forecasting water levels using the ConvLSTM algorithm in the 
+Everglades, USA
+Raidan Bassah
+a , *
+, Gerald Corzo
+a
+, Biswa Bhattacharya
+b
+, Saira M. Haider
+c
+, Eric D. Swain
+c
+,  
+Nicholas Aumen
+d
+a
+Hydroinformatics Department, IHE Delft Institute for Water Education, Westvest 7, 2611 AX Delft, Netherlands
+b
+Hydroinformatics Chair Group, IHE Delft Institute for Water Education, Westvest 7, 2611 AX Delft, Netherlands
+c
+U.S. Geological Survey, Davie, FL 33314, USA
+d
+U.S. Geological Survey, Loxahatchee, FL 33470, USA
+ARTICLE INFO
+This manuscript was handled by A. Bardossy, 
+Editor-in-Chief, with the assistance of Qiuhua 
+Liang, Associate Editor
+Keywords:
+Deep learning
+Convolutional LSTM
+Water-level forecasting
+Florida Everglades
+ABSTRACT
+Forecasting water levels in complex ecosystems like wetlands can support effective water resource management, 
+ecological conservation, and understanding surface and groundwater hydrology. Predictive models can be used 
+to simulate the complex interactions among natural processes, hydrometeorological factors, and human activ -
+ities. The Greater Everglades in the USA is a well-known example of an ecosystem where complexity has 
+motivated adoption of machine learning algorithms in water level pred
+
+=== REFERENCE 2 ===
+Metadata: None
+First Page Snippet:
+Review Article
+Smart farming for improving agricultural management
+Elsayed Said Mohamed a,⇑, AA. Belal a, Sameh Kotb Abd-Elmabod b, Mohammed A El-Shirbeny a, A. Gad a,
+Mohamed B Zahran a
+a National Authority for Remote Sensing and Space Sciences (NARSS), Cairo 11843, Egypt
+b Soils & Water Use Department, Agricultural and Biological Research Division, National Research Centre, Cairo 12622, Egypt
+article info
+Article history:
+Received 8 June 2021
+Revised 14 August 2021
+Accepted 17 August 2021
+Available online 6 September 2021
+Keyword:
+IoT
+Smart Agriculture
+5G
+Decision support systems
+Smart sensing
+abstract
+The food shortage and the population growth are the most challenges facing sustainable development
+worldwide. Advanced technologies such as artiﬁcial intelligence (AI), the Internet of Things (IoT), and
+the mobile internet can provide realistic solutions to the challenges that are facing the world.
+Therefore, this work focuses on the new approaches regarding smart farming (SF) from 2019 to 2021,
+where the work illustrates the data gathering, transmission, storage, analysis, and also, suitable solutions.
+IoT is one of the essential pillars in smart systems, as it connects sensor devices to perform various basic
+tasks. The smart irrigation system included those sensors for monitoring water level, irrigation efﬁciency,
+climate, etc. Smart irrigation is based on smart controllers and sensors as well as some mathematical
+relations. In addition, this work illustrated the applicatio
+
+=== REFERENCE 3 ===
+Metadata: {'/Creator': 'Elsevier', '/CrossMarkDomains[1]': 'elsevier.com', '/CrossmarkMajorVersionDate': '2010-04-23', '/CreationDate--Text': '16th August 2024', '/ElsevierWebPDFSpecifications': '7.0', '/robots': 'noindex', '/ModDate': 'D:20240816222324Z', '/Author': 'Chunliang Mai', '/doi': '10.1016/j.heliyon.2024.e35382', '/Keywords': 'PV cells,Subtraction average-based optimization,Metaheuristic algorithms,PV modules,Snake optimization algorithm', '/Producer': 'Acrobat Distiller 8.1.0 (Windows)', '/CreationDate': 'D:20240816220412Z', '/Title': 'An adaptive snake optimization algorithm incorporating Subtraction-Average-Based Optimizer for photovoltaic cell parameter identification', '/Subject': 'Heliyon, 10 (2024) e35382. doi:10.1016/j.heliyon.2024.e35382', '/CrossMarkDomains[2]': 'sciencedirect.com', '/CrossmarkDomainExclusive': 'true'}
+First Page Snippet:
+Heliyon 10 (2024) e35382
+Available online 27 July 2024
+2405-8440/© 2024 The Authors. Published by Elsevier Ltd. This is an open access article under the CC BY-NC-ND license
+(http://creativecommons.org/licenses/by-nc-nd/4.0/).
+Research article 
+An adaptive snake optimization algorithm incorporating 
+Subtraction-Average-Based Optimizer for photovoltaic cell 
+parameter identification 
+Chunliang Mai
+a , b
+, Lixin Zhang
+c , d , *
+, Xue Hu
+a , b 
+a
+College of Mechanical and Electrical Engineering, Shihezi University, Shihezi, 832003, China 
+b
+Key Laboratory of Northwest Agricultural Equipment, Ministry of Agriculture and Rural Affairs, Shihezi, 832003, China 
+c
+Bingtuan Energy Development Institute, Shihezi University, Shihezi, 832000, China 
+d
+Xinjiang Production & Construction Corps Key Laboratory of Advanced Energy Storage Materials and Technologies, Shihezi University, Shihezi, 
+832000, China   
+ARTICLE INFO  
+Keywords: 
+PV cells 
+Subtraction average-based optimization 
+Metaheuristic algorithms 
+PV modules 
+Snake optimization algorithm 
+ABSTRACT  
+Accurate parameter identification of photovoltaic (PV) models is essential for the optimal oper -
+ation and control of PV systems. However, PV cell modeling exhibits nonlinearity and involves 
+numerous challenging-to-solve unknown parameters, thereby reducing the utilization efficiency 
+of solar energy in PV systems. Therefore, this paper proposes an enhanced Snake algorithm 
+(ISASO) that integrates Subtraction Average-Based Optimizat
+
+=== REFERENCE 4 ===
+Metadata: {'/Creator': 'Elsevier', '/CrossMarkDomains[1]': 'elsevier.com', '/CrossmarkMajorVersionDate': '2010-04-23', '/CreationDate--Text': '14th December 2024', '/ElsevierWebPDFSpecifications': '7.0.1', '/robots': 'noindex', '/ModDate': 'D:20241214122508Z', '/Author': 'Satiprasad Sahoo', '/doi': '10.1016/j.jafr.2024.101424', '/Title': 'Advanced prediction of rice yield gaps under climate uncertainty using machine learning techniques in Eastern India', '/Keywords': 'Food security,Rice yield gap,Machine learning,Remote sensing', '/CreationDate': 'D:20241121130857Z', '/Producer': 'Acrobat Distiller 8.1.0 (Windows)', '/Subject': 'Journal of Agriculture and Food Research, 18 (2024) 101424. doi:10.1016/j.jafr.2024.101424', '/CrossMarkDomains[2]': 'sciencedirect.com', '/CrossmarkDomainExclusive': 'true'}
+First Page Snippet:
+Advanced prediction of rice yield gaps under climate uncertainty using 
+machine learning techniques in Eastern India
+Satiprasad Sahoo
+a , b , *
+, Chiranjit Singha
+c
+, Ajit Govind
+a
+a
+International Center for Agricultural Research in the Dry Areas (ICARDA), 2 Port Said, Victoria Sq, Ismail El-Shaaer Building, Maadi, Cairo, 11728, Egypt, 15A
+b
+Prajukti Research Private Limited, Baruipur, 743610, West Bengal, India
+c
+Department of Agricultural Engineering, Institute of Agriculture, Visva-Bharati (A Central University), Sriniketan, Birbhum, West Bengal, 731236, India
+ARTICLE INFO
+Keywords:
+Food security
+Rice yield gap
+Machine learning
+Remote sensing
+ABSTRACT
+The current study focuses on applying machine learning approaches to forecast future Kharif rice yield gaps in 
+eastern India while accounting for climate change implications. To achieve the United Nations Sustainable 
+Development Goals (SDGs), food security must be prioritized. Rice yield has been predicted using Cubist, GBM, 
+MARS, RF, SVM, and XGB machine learning methods, considering six factors: elevation, soil moisture, precipi -
+tation, temperature, soil temperature, and actual evapotranspiration. Climatic change scenarios were generated 
+using the latest climatic Coupled Model Intercomparison Project Phase 6 (CMIP6 MIROC6) Shared Socioeco -
+nomic Pathways (SSP) 2 – 4.5 and SSP5-8.5 datasets between 1990 and 2030. Finally, machine learning algo -
+rithms were used to identify rice yield gaps to achieve sustainable agric
+
+=== REFERENCE 5 ===
+Metadata: {'/Author': '', '/CreationDate': 'D:20171128010930Z', '/Creator': 'LaTeX with hyperref package', '/Keywords': '', '/ModDate': 'D:20171128010930Z', '/PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.17 (TeX Live 2016) kpathsea version 6.2.2', '/Producer': 'pdfTeX-1.40.17', '/Subject': '', '/Title': '', '/Trapped': '/False'}
+First Page Snippet:
+A Uniﬁed Approach to Interpreting Model
+Predictions
+Scott M. Lundberg
+Paul G. Allen School of Computer Science
+University of Washington
+Seattle, W A 98105
+slund1@cs.washington.edu
+Su-In Lee
+Paul G. Allen School of Computer Science
+Department of Genome Sciences
+University of Washington
+Seattle, W A 98105
+suinlee@cs.washington.edu
+Abstract
+Understanding why a model makes a certain prediction can be as crucial as the
+prediction’s accuracy in many applications. However, the highest accuracy for large
+modern datasets is often achieved by complex models that even experts struggle to
+interpret, such as ensemble or deep learning models, creating a tension between
+accuracy and interpretability. In response, various methods have recently been
+proposed to help users interpret the predictions of complex models, but it is often
+unclear how these methods are related and when one method is preferable over
+another. To address this problem, we present a uniﬁed framework for interpreting
+predictions, SHAP (SHapley Additive exPlanations). SHAP assigns each feature
+an importance value for a particular prediction. Its novel components include: (1)
+the identiﬁcation of a new class of additive feature importance measures, and (2)
+theoretical results showing there is a unique solution in this class with a set of
+desirable properties. The new class uniﬁes six existing methods, notable because
+several recent methods in the class lack the proposed desirable properties. Based
+on insights from this uniﬁc
+
+=== REFERENCE 6 ===
+Metadata: {'/ModDate': "D:20180307123553-05'00'", '/Title': 'untitled', '/Producer': 'Acrobat Distiller 8.1.0 (Windows)', '/Creator': "'Certified by IEEE PDFeXpress at 08/12/2017 10:27:06 AM'", '/CreationDate': "D:20180306232029+05'30'"}
+First Page Snippet:
+ICET2017, Antalya, Turkey 
+978-1-5386-1949-0/17/$31.00 ©2017 IEEE 
+Understanding of a Convolutional Neural Network 
+ 
+Saad ALBAWI , Tareq Abed MOHAMMED 
+Department of Computer Engineering 
+Faculty of Engineering and Architecture 
+Istanbul Kemerburgaz University 
+Istanbul, Turkey 
+Saad AL-ZAWI 
+Department of Electronic Engineering  
+Faculty of Engineering  
+Diyala University  
+Diyala , Iraq 
+  
+Abstract— The term Deep Learning or Deep Neural Network 
+refers to Artificial Neural Networks (ANN) with multi layers . 
+Over the last few decades, it has been considered to be one of the 
+most powerful tools, and has become very popular in the 
+literature as it is able to handle a huge amount of data. The 
+interest in having deeper hidden layers has recently begun to 
+surpass classical methods performance in different fields; 
+especially in pattern recognition. One of the most popular deep 
+neural networks is the Convolutional Neural Network (CNN). It 
+take this name from mathematical linear operation between 
+matrixes called convolution. CNN have multiple layers; including 
+convolutional layer, non-linearity layer, pooling layer and fully-
+connected layer. The convolutional and fully- connected layers 
+have parameters but pooling and non-linearity layers don't have 
+parameters. The CNN has an excellent performance in machine 
+learning problems. Specially the applications that deal with 
+image data, such as largest image classification data set (Image 
+Net),  computer vision, and in na
+
+=== REFERENCE 7 ===
+Metadata: {'/Author': '', '/CreationDate': 'D:20240314011347Z', '/Creator': 'LaTeX with hyperref', '/Keywords': '', '/ModDate': 'D:20240314011347Z', '/PTEX.Fullbanner': 'This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) kpathsea version 6.3.5', '/Producer': 'pdfTeX-1.40.25', '/Subject': '', '/Title': '', '/Trapped': '/False'}
+First Page Snippet:
+Feasibility of machine learning-based rice yield prediction in
+India at the district level using climate reanalysis data
+Djavan De Clercq, Adam Mahdi
+University of Oxford
+Abstract
+Yield forecasting, the science of predicting agricultural productivity before the crop harvest
+occurs, helps a wide range of stakeholders make better decisions around agricultural planning.
+This study aims to investigate whether machine learning-based yield prediction models can capa-
+bly predict Kharif season rice yields at the district level in India several months before the rice
+harvest takes place. The methodology involved training 19 machine learning models such as Cat-
+Boost, LightGBM, Orthogonal Matching Pursuit, and Extremely Randomized Trees on 20 years
+of climate, satellite, and rice yield data across 247 of India’s rice-producing districts. In addition
+to model-building, a dynamic dashboard was built understand how the reliability of rice yield
+predictions varies across districts. The results of the proof-of-concept machine learning pipeline
+demonstrated that rice yields can be predicted with a reasonable degree of accuracy, with out-
+of-sample R2, MAE, and MAPE performance of up to0.82, 0.29, and 0.16 respectively. These
+results outperformed test set performance reported in related literature on rice yield modeling
+in other contexts and countries. In addition, SHAP value analysis was conducted to infer both
+the importance and directional impact of the climate and remote sensing variable
+
+=== REFERENCE 8 ===
+Metadata: {'/Keywords': 'material-aware agents; computer vision; manufacturing inspection; Convolutional Neural Network; feedback-driven optimization; real-time contamination detection', '/Creator': 'LaTeX with hyperref', '/ModDate': "D:20260303130239+01'00'", '/Trapped': '/False', '/CreationDate': "D:20260303182607+08'00'", '/Producer': 'pdfTeX-1.40.25; modified using OpenPDF 1.4.2', '/Subject': 'Modern manufacturing quality control demands intelligent, adaptive inspection systems capable of real-time contamination detection with minimal computational overhead. We present a five-agent vision framework for material-aware contamination detection in manufacturing environments. The system comprises: a Material Classification Agent that identifies contamination type (fiber, sand, or mixed), three Material-Specific Detection Agents, each employing patch-based CNNs optimized for their respective material with dynamic patch size selection (128 px, 256 px, 384 px), and an Adaptation Agent that monitors performance and eliminates consistently failing patch size configurations. This hierarchical architecture enables intelligent routing to specialized detectors and continuous refinement through performance-driven adaptation. The Material Classification Agent achieves 98% accuracy in contamination type identification. Material-specific agents demonstrate F1-scores of 0.968 (fiber), 0.977 (sand), and 0.977 (mixed) with real-time inference (2.40–11.11 ms per 512  512 image). The Adaptation Agent implements selective patch size elimination: configurations failing quality thresholds (F1 < 0.5) across multiple evaluation cycles are removed from the detection pipeline. On the synthetic test split used in this study, comparative evaluation against PatchCore, WinCLIP, and PaDiM shows 3–45 higher F1-scores with superior accuracy–latency trade-offs, validating the efficacy of specialized material-aware architectures for manufacturing contamination detection.', '/PTEX.Fullbanner': 'This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) kpathsea version 6.3.5', '/Author': 'Yuan Xing, Xuedong Ding and Haowen Pan', '/Title': 'Agentic Vision Framework for Real-Time Manufacturing Contamination Detection Using Patch-Based Lightweight Convolutional Neural Networks'}
+First Page Snippet:
+Academic Editor: Ying-Ren Chien
+Received: 20 December 2025
+Revised: 10 February 2026
+Accepted: 26 February 2026
+Published: 3 March 2026
+Copyright: © 2026 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license.
+Article
+Agentic Vision Framework for Real-Time Manufacturing
+Contamination Detection Using Patch-Based Lightweight
+Convolutional Neural Networks
+Yuan Xing 1,*
+ , Xuedong Ding 2 and Haowen Pan 3
+1 Department of Engineering Technology, University of Wisconsin-Stout, Menomonie, WI 54751, USA
+2 College of Science, Technology, Engineering, Mathematics & Management (CSTEMM), University of
+Wisconsin-Stout, Menomonie, WI 54751, USA; dingx@uwstout.edu
+3 Changzhou Yaoyuanxing Electronic Technology Co., Ltd., Changzhou 213000, China; hpan2414@gmail.com
+* Correspondence: xingy@uwstout.edu
+Abstract
+Modern manufacturing quality control demands intelligent, adaptive inspection systems
+capable of real-time contamination detection with minimal computational overhead. We
+present a five-agent vision framework for material-aware contamination detection in man-
+ufacturing environments. The system comprises: a Material Classification Agent that
+identifies contamination type (fiber, sand, or mixed), three Material-Specific Detection
+Agents, each employing patch-based CNNs optimized for their respective material with dy-
+namic patch size selection (128 px, 256 px, 3
+
+=== REFERENCE 9 ===
+Metadata: {'/Author': '章～～', '/Comments': '', '/Company': '', '/CreationDate': "D:20250918121800+05'18'", '/Creator': 'WPS 文字', '/Keywords': '', '/ModDate': "D:20250918121800+05'18'", '/Producer': 'macOS 版本13.4（版号22F5037d） Quartz PDFContext', '/SourceModified': "D:20250918121800+05'18'", '/Subject': '', '/Title': '', '/Trapped': '/False'}
+First Page Snippet:
+Fire Salamander Optimization Algorithm
+JinchengZhang*1[0009-0005-1860-0009]
+1FacultyofScienceandTechnology,RajabhatMahaSarakhamUniversity,MahaSarakham
+44000,Thailand
+zjc1639834588@gmail.com
+Abstract. This paper proposes a novel heuristic optimization algorithm, the
+Fire Salamander Optimization (FSO), inspired by the biological characteristics
+of fire salamanders, including their nocturnal foraging behavior, color
+adaptation,tailenergyreserves,andvenomdefensemechanisms.Bysimulating
+the behavior of fire salamanders in their natural environment, FSO transforms
+these behavioral characteristics into an optimization algorithm's search
+mechanism, effectively combining global and local search. This paper details
+FSO's algorithm design, mathematical model, unique mechanisms, and
+theoretical analysis. A plain-text mathematical formula system is proposed to
+describe the algorithm's update rules, energy mechanism, inferior solution
+exclusion field, and wetting migration strategy. This algorithm exhibits
+remarkable diversity maintenance and adaptive search capabilities, providing a
+newapproachtosolvingcomplexoptimizationproblems.
+Keywords:Firesalamanderheuristicoptimizationalgorithm,tailenergy
+mechanism,inferiorsolutionexclusionfield,moistmigration,adaptivesearch.
+1Introduction
+Heuristic optimization algorithms have attracted widespread attention due to their
+superiority in solving high-dimensional, nonlinear, and complex constrained
+problems. In recent years, optimization algorithms desi
+
+=== REFERENCE 10 ===
+Metadata: {'/Creator': ' TeX output 2008.11.10:1750', '/Producer': 'dvipdfm 0.13.2c, Copyright © 1998, by Mark A. Wicks', '/CreationDate': "D:20081110175046-05'00'"}
+First Page Snippet:
+Applications of Taylor Series
+Jacob Fosso-Tande
+Department of Physics and Astronomy, University of Tennessee
+401 A.H. Nielsen Physics Building 1408 Circle Drive
+(Completed 1st October, 2008; submitted 23rd October, 2008)
+Polynomial functions are easy to understand but complicated functions, inﬁnite polynomials,
+are not obvious. Inﬁnite polynomials are made easier when represented using series: complicated
+functions are easily represented using Taylor’s series. This representation make some functions
+properties easy to study such as the asymptotic behavior. Diﬀerential equations are made easy
+with Taylor series. Taylor’s series is an essential theoretical tool in computational science and
+approximation. This paper points out and attempts to illustrate some of the many applications of
+Taylor’s series expansion. Concrete examples in the physical science division and various engineering
+ﬁelds are used to paint the applications pointed out.
+INTRODUCTION
+Taylors series is an expansion of a function into an
+inﬁnite series of a variable x or into a ﬁnite series plus a
+remainder term[1]. The coeﬃcients of the expansion or of
+the subsequent terms of the series involve the successive
+derivatives of the function. The function to be expanded
+should have a nth derivative in the interval of expansion.
+The series resulting from Taylors expansion is referred
+to as the Taylor series. The series is ﬁnite and the only
+concern is the magnitude of the remainder. Given the
+interval of expansiona ≦ 
+
+=== REFERENCE 11 ===
+Metadata: {'/Keywords': 'deep-learning-based image reconstruction; magnetic resonance imaging; logarithm-scaled loss; scan-specific MRI reconstruction; self-supervised learning', '/Creator': 'LaTeX with hyperref', '/ModDate': "D:20251126015037+01'00'", '/Trapped': '/False', '/CreationDate': "D:20251125130033+02'00'", '/Producer': 'pdfTeX-1.40.25; modified using OpenPDF 1.4.2', '/Subject': ' Background/Objectives: Magnetic resonance imaging (MRI) is a widely used non-invasive imaging modality that provides high-fidelity soft-tissue contrast without ionizing radiation. However, acquiring high-resolution MRI scans is time-consuming, necessitating accelerated acquisition and reconstruction methods. Recently, self-supervised learning approaches have been introduced for reconstructing undersampled MRI data without external fully sampled ground truth. Methods: In this work, we propose a logarithmic scaled scheme for conventional loss functions (e.g., 1, 2) to enhance self-supervised MRI reconstruction. Standard self-supervised methods typically compute loss in the k-space domain, which tends to overemphasize low spatial frequencies while under-representing high-frequency information. Our method introduces a logarithmic scaling to adaptively rescale residuals, emphasizing high-frequency contributions and improving perceptual quality. Results: Experiments on public datasets demonstrate consistent quantitative improvements when the proposed log-scaled loss is applied within a self-supervised MRI reconstruction framework. Conclusions: The proposed approach improves reconstruction fidelity and perceptual quality while remaining lightweight, architecture-agnostic, and readily integrable into existing self-supervised MRI reconstruction pipelines.  ', '/PTEX.Fullbanner': 'This is pdfTeX, Version 3.141592653-2.6-1.40.25 (TeX Live 2023) kpathsea version 6.3.5', '/Author': 'Jaejin Cho', '/Title': 'Logarithmic Scaling of Loss Functions for Enhanced Self-Supervised Accelerated MRI Reconstruction'}
+First Page Snippet:
+Academic Editors: Ghazanfar Latif
+and Jaafar Alghazo
+Received: 4 November 2025
+Revised: 20 November 2025
+Accepted: 24 November 2025
+Published: 25 November 2025
+Citation: Cho, J. Logarithmic Scaling
+of Loss Functions for Enhanced
+Self-Supervised Accelerated MRI
+Reconstruction. Diagnostics 2025, 15,
+2993. https://doi.org/10.3390/
+diagnostics15232993
+Copyright: © 2025 by the author.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+Article
+Logarithmic Scaling of Loss Functions for Enhanced
+Self-Supervised Accelerated MRI Reconstruction
+Jaejin Cho
+Department of Artificial Intelligence and Robotics, Sejong University, Seoul 05006, Republic of Korea;
+jaejincho@sejong.ac.kr
+Abstract
+Background/Objectives:Magnetic resonance imaging (MRI) is a widely used non-invasive
+imaging modality that provides high-fidelity soft-tissue contrast without ionizing radiation.
+However, acquiring high-resolution MRI scans is time-consuming, necessitating accelerated
+acquisition and reconstruction methods. Recently , self-supervised learning approaches have
+been introduced for reconstructing undersampled MRI data without external fully sampled
+ground truth.Methods: In this work, we propose a logarithmic scaled scheme for conven-
+tional loss functions (e.g.,ℓ1, ℓ2) to enhance self-supervised MRI reconstruction. Standard
+self-supervised met
+
+=== REFERENCE 12 ===
+Metadata: {'/Author': 'Mailson Ribeiro Santos, Affonso Guedes and Ignacio Sanchez-Gendriz', '/CreationDate': "D:20240205105512+08'00'", '/Creator': 'LaTeX with hyperref', '/Keywords': 'Explainable Artificial Intelligence;rolling element bearing; ML; fault detection and diagnosis', '/ModDate': "D:20240205040211+01'00'", '/Producer': 'pdfTeX-1.40.25', '/Subject': 'This study introduces an efficient methodology for addressing fault detection, classification, and severity estimation in rolling element bearings. The methodology is structured into three sequential phases, each dedicated to generating distinct machine-learning-based models for the tasks of fault detection, classification, and severity estimation. To enhance the effectiveness of fault diagnosis, information acquired in one phase is leveraged in the subsequent phase. Additionally, in the pursuit of attaining models that are both compact and efficient, an explainable artificial intelligence (XAI) technique is incorporated to meticulously select optimal features for the machine learning (ML) models. The chosen ML technique for the tasks of fault detection, classification, and severity estimation is the support vector machine (SVM). To validate the approach, the widely recognized Case Western Reserve University benchmark is utilized. The results obtained emphasize the efficiency and efficacy of the proposal. Remarkably, even with a highly limited number of features, evaluation metrics consistently indicate an accuracy of over 90% in the majority of cases when employing this approach.', '/Title': 'SHapley Additive exPlanations (SHAP) for Efficient Feature Selection in Rolling Bearing Fault Diagnosis'}
+First Page Snippet:
+Citation: Santos, M. R.; Guedes, A.;
+Sanchez-Gendriz, I. SHapley Additive
+exPlanations (SHAP) for Efficient
+Feature Selection in Rolling Bearing
+Fault Diagnosis. Mach. Learn. Knowl.
+Extr. 2024, 6, 316–341. https://
+doi.org/10.3390/make6010016
+Academic Editor: Luca Longo
+Received: 5 October 2023
+Revised: 30 November 2023
+Accepted: 4 December 2023
+Published: 5 February 2024
+Copyright: © 2024 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license (https://
+creativecommons.org/licenses/by/
+4.0/).
+machine learning &
+knowledge extraction
+Article
+SHapley Additive exPlanations (SHAP) for Efficient Feature
+Selection in Rolling Bearing Fault Diagnosis
+Mailson Ribeiro Santos 1,*, Affonso Guedes 2
+ and Ignacio Sanchez- Gendriz 3
+1 Postgraduate Program in Electrical and Computer Engineering, Technology Center, Federal University of Rio
+Grande do Norte, Natal 59078-970, Rio Grande do Norte, Brazil
+2 Department of Computer Engineering and Automation, Federal University of Rio Grande Do Norte,
+Natal 59078-970, Rio Grande do Norte, Brazil; affonso@dca.ufrn.br
+3 Laboratory for Technological Innovation in Health (LAIS), Hospital Universitário Onofre Lopes, Federal
+University of Rio Grande Do Norte (UFRN), Natal 59078-970, Rio Grande do Norte, Brazil;
+ignacio.gendriz@lais.huol.ufrn.br
+* Correspondence: mailson.ribeiro@ufrn.br
+Abstract: This study introduces an efficie
+
+=== REFERENCE 13 ===
+Metadata: {'/Producer': 'iText® 5.5.13.3 ©2000-2022 iText Group NV (SPRINGER SBM; licensed version)', '/CreationDate': "D:20250719040214+02'00'", '/ModDate': "D:20250719040214+02'00'"}
+First Page Snippet:
+Multi scale supervised entropy 
+weighted binary pattern for texture 
+classification
+Xiaochun Xu1 & Bin Li2
+Texture is a crucial visual and sensory attribute in understanding the world. The complexity of 
+imaging environments, variations in acquisition angles and distances, and differences in resolution 
+make representing multi-scale texture features a core challenge in texture analysis. However, most 
+existing multi-scale methods are overly complex and redundant, often neglecting the correlation of 
+texture features across different scales. To tackle these challenges, this paper proposes an efficient 
+multi-scale supervised entropy-weighted binary pattern for texture classification. Firstly, this paper 
+introduces a local entropy-weighted histogram based on two-dimensional entropy to enhance the 
+discriminative power of binary pattern operators. Secondly, to select the optimal texture scale from 
+the Gaussian scale space, the paper proposes a local entropy-based optimal selection mechanism 
+(LEOSM) grounded in the uniform properties of the proposed local entropy-weighted histogram. 
+A local entropy-based optimal selection mechanism (LEOSM) is designed to adaptively select 
+representative texture scales from the Gaussian scale space, based on the uniformity properties of the 
+proposed local entropy-weighted histogram, thereby enhancing scale robustness. Thirdly, a cross-
+scale uniformity supervised pattern framework (CSUSPF) is proposed to jointly encode multi-scale and 
+cros
+
+=== REFERENCE 14 ===
+Metadata: {'/Author': 'Dania Dallah, Hana Sulieman, Ayman Al Zaatreh, Firuz Kamalov', '/CreationDate': "D:20250708115638+08'00'", '/Creator': 'LaTeX with hyperref', '/Keywords': 'outlier detection; range distribution; order statistic; data analysis', '/ModDate': "D:20250708055947+02'00'", '/Producer': 'pdfTeX-1.40.25', '/Subject': ' Outlier detection plays a key role in data analysis by improving data quality, uncovering data entry errors, and spotting unusual patterns, such as fraudulent activities. Choosing the right detection method is essential, as some approaches may be too complex or ineffective depending on the data distribution. In this study, we explore a simple yet powerful approach using the range distribution to identify outliers in univariate data. We compare the effectiveness of two range statistics: we normalize the range by the standard deviation () and the interquartile range (IQR) across different types of distributions, including normal, logistic, Laplace, and Weibull distributions, with varying sample sizes (n) and error rates (). An evaluation of the range behavior across multiple distributions allows for the determination of threshold values for identifying potential outliers. Through extensive experimental work, the accuracy of both statistics in detecting outliers under various contamination strategies, sample sizes, and error rates (= 0.1, 0.05, 0.01) is investigated. The results demonstrate the flexibility of the proposed statistic, as it adapts well to different underlying distributions and maintains robust detection performance under a variety of conditions. Our findings underscore the value of an adaptive method for reliable anomaly detection in diverse data environments.', '/Title': 'Empirical Evaluation of the Relative Range for Detecting Outliers'}
+First Page Snippet:
+Academic Editor: Kichun Lee
+Received: 29 May 2025
+Revised: 30 June 2025
+Accepted: 3 July 2025
+Published: 7 July 2025
+Citation: Dallah, D.; Sulieman, H.;
+Alzaatreh, A.A.; Kamalov, F. Empirical
+Evaluation of the Relative Range for
+Detecting Outliers. Entropy 2025, 27,
+731. https://doi.org/10.3390/
+e27070731
+Copyright: © 2025 by the authors.
+Licensee MDPI, Basel, Switzerland.
+This article is an open access article
+distributed under the terms and
+conditions of the Creative Commons
+Attribution (CC BY) license
+(https://creativecommons.org/
+licenses/by/4.0/).
+Article
+Empirical Evaluation of the Relative Range for
+Detecting Outliers
+Dania Dallah 1
+ , Hana Sulieman 1,*
+ , Ayman Al Zaatreh 1
+ and Firuz Kamalov 2,*
+1 Department of Mathematics and Statistics, American University of Sharjah, Sharjah 26666,
+United Arab Emirates; g00078476@alumni.aus.edu (D.D.); aalzaatreh@aus.edu (A.A.Z.)
+2 School of Engineering, Applied Science and Technology, Canadian University Dubai,
+Dubai 14143, United Arab Emirates
+* Correspondence: hsulieman@aus.edu (H.S.); firuz@cud.ac.ae (F.K.)
+Abstract
+Outlier detection plays a key role in data analysis by improving data quality, uncovering
+data entry errors, and spotting unusual patterns, such as fraudulent activities. Choosing the
+right detection method is essential, as some approaches may be too complex or ineffective
+depending on the data distribution. In this study, we explore a simple yet powerful
+approach using the range distribution to identify outliers i
+
+=== REFERENCE 15 ===
+Metadata: {'/Subject': 'Neural Information Processing Systems http://nips.cc/', '/Publisher': 'Curran Associates, Inc.', '/Language': 'en-US', '/Created': '2015', '/Description-Abstract': 'The goal of precipitation nowcasting is to predict the future rainfall intensity in a local region over a relatively short period of time. Very few previous studies have examined this crucial and challenging weather forecasting problem from the machine learning perspective. In this paper, we formulate precipitation nowcasting as a spatiotemporal sequence forecasting problem in which both the input and the prediction target are spatiotemporal sequences. By extending the fully connected LSTM (FC-LSTM) to have convolutional structures in both the input-to-state and state-to-state transitions, we propose the convolutional LSTM (ConvLSTM) and use it to build an end-to-end trainable model for the precipitation nowcasting problem. Experiments show that our ConvLSTM network captures spatiotemporal correlations better and consistently outperforms FC-LSTM and the state-of-the-art operational ROVER algorithm for precipitation nowcasting.', '/Producer': 'PyPDF2', '/Title': 'Convolutional LSTM Network: A Machine Learning Approach for Precipitation Nowcasting', '/Date': '2015', '/ModDate': "D:20160216125132-08'00'", '/Published': '2015', '/Type': 'Conference Proceedings', '/firstpage': '802', '/Book': 'Advances in Neural Information Processing Systems 28', '/Description': 'Paper accepted and presented at the Neural Information Processing Systems Conference (http://nips.cc/)', '/EventType': 'Poster', '/Author': 'Xingjian SHI, Zhourong Chen, Hao Wang, Dit-Yan Yeung, Wai-kin Wong, Wang-chun WOO', '/lastpage': '810'}
+First Page Snippet:
+Convolutional LSTM Network: A Machine Learning
+Approach for Precipitation Nowcasting
+Xingjian Shi Zhourong Chen Hao Wang Dit-Yan Y eung
+Department of Computer Science and Engineering
+Hong Kong University of Science and Technology
+{xshiab,zchenbb,hwangaz,dyyeung}@cse.ust.hk
+Wai-kin Wong Wang-chun Woo
+Hong Kong Observatory
+Hong Kong, China
+{wkwong,wcwoo}@hko.gov.hk
+Abstract
+The goal of precipitation nowcasting is to predict the future rainfall intensity in a
+local region over a relatively short period of time. Very few previous studies have
+examined this crucial and challenging weather forecasting problem from the ma-
+chine learning perspective. In this paper, we formulate precipitation nowcasting
+as a spatiotemporal sequence forecasting problem in which both the input and the
+prediction target are spatiotemporal sequences. By extending the fully connected
+LSTM (FC-LSTM) to have convolutional structures in both the input-to-state and
+state-to-state transitions, we propose the convolutional LSTM (ConvLSTM) and
+use it to build an end-to-end trainable model for the precipitation nowcasting prob-
+lem. Experiments show that our ConvLSTM network captures spatiotemporal
+correlations better and consistently outperforms FC-LSTM and the state-of-the-
+art operational ROVER algorithm for precipitation nowcasting.
+1 Introduction
+Nowcasting convective precipitation has long been an important problem in the ﬁeld of weather
+forecasting. The goal of this task is to give precise and timely predi
+
+=== REFERENCE 16 ===
+Metadata: {'/Author': 'H3R', '/Creator': 'Microsoft® Word 2019', '/CreationDate': "D:20250121172412+08'00'", '/ModDate': "D:20250121172412+08'00'", '/Producer': 'Microsoft® Word 2019'}
+First Page Snippet:
+ILKOM Jurnal Ilmiah Vol. 16, No. 2, August 2024, pp. 115-124  
+Accredited 2nd by RISTEKBRIN No. 200/M/KPT/2020; E-ISSN 2548-7779 | P-ISSN 2087-1716 
+ 
+  
+ 
+ 
+ 
+       http://dx.doi.org/10.33096/ilkom.v16i2.1948.115-124 
+115 
+ 
+Prediction and Analysis of Rice Production and Yields 
+Using Ensemble Learning Techniques 
+ 
+Yudha Islami Sulistyaa,1*; Aina Musdholifahb,2,; Chrissandy Sapuleteb,3,; Elsi Titasari Br Bangunb,4; 
+Hizbullah Hamdab,5; Sarah Anjanib,6 Abednego Dwi Septiadia,7; 
+a Department of Software Engineering, Faculty of Informatics, Institut Teknologi Telkom Purwokerto, Indonesia 
+b Department of Computer Science and Electronics, FMIPA, Universitas Gadjah Mada, Indonesia 
+1 yudhaislami@telkomuniversity.ac.id; 2 aina_m@ugm.ac.id; 3 chrissandysapulete@mail.ugm.ac.id; 4 elsititasaribrbangun@mail.ugm.ac.id; 5 
+hizbullah.hamda@mail.ugm.ac.id; 6 sarahanjani@mail.ugm.ac.id; 7 abednego@telkomuniversity.ac.id 
+* Corresponding author 
+ 
+Article history: Received December 11, 2023; Revised January 28, 2024; Accepted August 04, 2024; Available online August 20, 2024  
+ 
+ 
+Keywords: Agricultural Efficiency; ARIMA; Ensemble Learning; Prediction; Rice Production; Rice Yield 
+Introduction 
+In the current era of globalization, accurate predictions regarding rice production and yield have important 
+relevance to sustainable development. Referring to the Sustainable Development Goals (SDGs) of the United Nations, 
+the second goal underlines the importance of food security. This study a
+
+=== REFERENCE 17 ===
+Metadata: {'/CrossMarkDomains[1]': 'springer.com', '/Creator': 'Adobe InDesign 18.3 (Windows)', '/ModDate': "D:20240917115449+02'00'", '/Trapped': '/False', '/CreationDate': "D:20240916053941+02'00'", '/CrossmarkMajorVersionDate': '2010-04-23', '/Producer': 'Adobe PDF Library 17.0; modified using iText® 5.3.5 ©2000-2012 1T3XT BVBA (SPRINGER SBM; licensed version)', '/doi': '10.1038/s41598-024-72624-4', '/CrossMarkDomains[2]': 'springerlink.com', '/CrossmarkDomainExclusive': 'true'}
+First Page Snippet:
+Rice yield prediction through 
+integration of biophysical 
+parameters with SAR and optical 
+remote sensing data using machine 
+learning models
+Sonam Sah1,2, Dipanwita Haldar3, RN Singh2, B. Das4 & Ajeet Singh Nain1
+In an era marked by growing global population and climate variability, ensuring food security has 
+become a paramount concern. Rice, being a staple crop for billions of people, requires accurate and 
+timely yield prediction to ensure global food security. This study was undertaken across two rice crop 
+seasons in the Udham Singh Nagar district of Uttarakhand state to predict rice yield at 45, 60 and 
+90 days after transplanting (DAT) through machine learning (ML) models, utilizing a combination of 
+optical and Synthetic Aperture Radar (SAR) data in conjunction with crop biophysical parameters. 
+Results revealed that the ML models were able to provide relatively accurate early yield estimates. 
+For summer rice, eXtreme gradient boosting (XGB) was the best-performing model at all three stages 
+(45, 60, and 90 DAT), while for kharif rice, the best-performing models at 45, 60, and 90 DAT were 
+XGB, Neural network (NNET), and Cubist, respectively. The combined ranking of ML models showed 
+that prediction accuracy improved as the prediction date approaches harvest, and the best prediction 
+of yield was observed at 90 DAT for both summer and kharif rice. Overall rankings indicate that for 
+summer rice, the top three models were XGB, NNET, and Support vector regression, w
+
+=== REFERENCE 18 ===
+Metadata: {'/Appligent': 'StampPDF Batch 6.5 Linux 64 bit Jan 16 2017 Library APDFL10.1.0a', '/Author': 'Dr. Yanina Shkel, Prof. Maxim Raginsky, Prof. Sergio Verdú', '/CreationDate': "D:20170806000545+05'30'", '/Creator': 'Appligent StampPDF Batch 6.5', '/ModDate': "D:20170831115821-04'00'", '/PTEX.Fullbanner': 'This is pdfTeX, Version 3.14159265-2.6-1.40.17 (TeX Live 2016) kpathsea version 6.2.2', '/Producer': 'Acrobat Distiller 9.0.0 (Windows)', '/Title': 'Universal lossy compression under logarithmic loss', '/Trapped': '/False'}
+First Page Snippet:
+1
+Universal lossy compression under logarithmic loss
+Y anina Shkel, Maxim Raginsky, and Sergio V erd ´u
+Abstract—Universal lossy source coding with the logarithmic
+loss distortion criterion is studied. Bounds on the non-asymptotic
+fundamental limit of ﬁxed-length universal coding with respect to
+a family of distributions are derived. These bounds generalize the
+well-known minimax bounds for universal lossless source coding.
+The asymptotic behavior of the resulting optimization problem is
+studied for a family of i.i.d. sources with a ﬁnite alphabet size, and
+is characterized up to a constant. The redundancy of memoryless
+sources behaves like
+k
+2 log n, where n is the blocklength and k
+is the number of degrees of freedom in the parameter space.
+The impact of the coding rate is on the constant term: higher
+compression rate effectively reduces the volume of the parameter
+uncertainty set.
+I. I NTRODUCTION
+This paper studies fundamental limits of ﬁxed-length univer-
+sal lossy compression. In this setting the goal is to minimize
+the distortion of the original data given the target rate of
+compression. The true parameters of the source distribution
+are not known; however, it is known that they belong to some
+family, Λ. We wish to design a compressor which simulta-
+neously performs well regardless of the actual parameter in
+Λ. The performance of this compressor is measured in terms
+of additional distortion incurred due to uncertainty about the
+distribution of the source.
+The approach 
+
+=== REFERENCE 19 ===
+Metadata: {'/Author': 'AURORA', '/Creator': 'Microsoft® Word LTSC', '/CreationDate': "D:20260413125158+01'00'", '/ModDate': "D:20260413125158+01'00'", '/Producer': 'Microsoft® Word LTSC'}
+First Page Snippet:
+The Interaction of Data Augmentation and Loss 
+Functions: A Comparative Study of Focal Loss and 
+Weighted Binary Cross-Entropy in Sparse Stroke CT 
+Datasets 
+ 
+Authors 
+Brown Klinton, Chris Bell, Favour Olaoye 
+ 
+Abstract 
+Stroke is a life-threatening neurological condition that requires rapid and accurate diagnosis, 
+where computed tomography (CT) imaging plays a critical role in early detection. However, 
+automated stroke detection using deep learning remains challenging due to the presence of 
+highly imbalanced and sparse datasets, where stroke-positive cases are significantly fewer 
+than normal cases. This imbalance often leads to biased model learning and poor sensitivity 
+to clinically important minority classes. 
+This study investigates the interaction between data augmentation techniques and loss 
+functions in deep learning-based stroke CT image classification. Specifically, it compares the 
+performance of Focal Loss and Weighted Binary Cross-Entropy (WBCE) under different data 
+augmentation strategies. A controlled experimental framework was adopted using a 
+convolutional neural network (CNN), where all architectural and training parameters were 
+kept constant while varying augmentation intensity and loss functions. 
+The study evaluates model performance using accuracy, precision, recall, F1-score, and 
+ROC-AUC to provide a comprehensive assessment under class imbalance conditions. The 
+results show that data augmentation significantly improves model generalization, 
+
+=== REFERENCE 20 ===
+Metadata: {'/Producer': 'MiKTeX pdfTeX-1.40.27', '/Author': '', '/Title': '', '/Subject': '', '/Creator': 'LaTeX with hyperref', '/Keywords': '', '/CreationDate': "D:20250424002612+10'00'", '/ModDate': "D:20250424002612+10'00'", '/Trapped': '/False', '/PTEX.Fullbanner': 'This is MiKTeX-pdfTeX 4.21.0 (1.40.27)'}
+First Page Snippet:
+Parabola Volume 61, Issue 1 (2025)
+An introduction to Taylor series and their applications:
+from proving Euler’s formula to computingπ
+Marvin Hicke1
+1 Introduction
+In a nutshell, a Taylor series decomposes a functionf(x)into an infinite series, with
+each term involving a power ofxand a coefficient determined by the function’s deriva-
+tives at a specific pointx=a.
+Taylor series are widely used in mathematics, physics, engineering and other fields
+for approximating functions and solving differential equations 2. This paper presents
+a concise yet intuitive introduction to Taylor series. We show how the series naturally
+emerge from applying the Fundamental Theorem of Calculus. To demonstrate their
+utility, we use Taylor series to develop numerical methods for approximating the val-
+ues ofeandπ, prove the famous Euler formula, and explore a generalization where
+single-valued arguments are replaced by square matrices.
+−2 −1 1 2
+1
+2
+3
+x
+y
+ex
+1 +x
+1 +x+ 1
+2 x2
+1 +x+ 1
+2 x2 + 1
+6 x3
+Figure 1:Approximatinge x with polynomials
+To motivate the analysis, consider the graph in Figure 1. The exponential function
+ex can be approximated with increasing accuracy using linear, quadratic and cubic
+1Marvin Hicke is a junior at Webb School of Knoxville, Knoxville, TN, USA.
+2Differential equations are equations where the unknown quantities are functions and their deriva-
+tives, e.g.,f(x) = d
+dx f(x).
+1
+
