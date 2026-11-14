@@ -13,7 +13,12 @@ RESULTS_DIR = os.path.join(BASE_DIR, "results")
 DATASET_CSV = os.path.join(RESULTS_DIR, "spatial_integrated_dataset.csv")
 
 # Google Earth Engine Cloud Project
-GEE_PROJECT ="steam-link-502305-p5"
+# Google Earth Engine Cloud Project
+GEE_PROJECT = "rice-yield-prediction-505316"
+
+# Render service account
+GEE_SERVICE_ACCOUNT = "riceai-render@rice-yield-prediction-505316.iam.gserviceaccount.com"
+GEE_KEY_FILE = "/etc/secrets/gee-service-account.json"
 
 # ==========================================================
 # DISTRICT COORDINATES & BOUNDING BOXES (Tamil Nadu, India)
@@ -277,8 +282,19 @@ def fetch_gee_satellite_data(district: str, year: int, season: str) -> Dict[str,
     # ======================================================
     try:
         import ee
-        ee.Initialize(project=GEE_PROJECT)
 
+        if os.path.exists(GEE_KEY_FILE):
+            credentials = ee.ServiceAccountCredentials(
+                GEE_SERVICE_ACCOUNT,
+                key_file=GEE_KEY_FILE
+            )
+            ee.Initialize(credentials=credentials, project=GEE_PROJECT)
+        else:
+            # Use normal local authentication on your Mac
+            ee.Initialize(project=GEE_PROJECT)
+
+
+        
         bbox = coords["bbox"]
         roi = ee.Geometry.Rectangle(bbox)
         vegetation_source = "COPERNICUS/S2_SR_HARMONIZED"
